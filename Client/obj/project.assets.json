@@ -1,0 +1,2202 @@
+{
+  "version": 4,
+  "targets": {
+    "net10.0": {
+      "AsmResolver/6.0.1": {
+        "type": "package",
+        "compile": {
+          "lib/net10.0/AsmResolver.dll": {
+            "related": ".pdb;.xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/_._": {
+            "related": ".pdb;.xml"
+          }
+        }
+      },
+      "AsmResolver.DotNet/6.0.1": {
+        "type": "package",
+        "dependencies": {
+          "AsmResolver.PE": "6.0.1",
+          "IsExternalInit": "1.0.3"
+        },
+        "compile": {
+          "lib/net10.0/AsmResolver.DotNet.dll": {
+            "related": ".pdb;.xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/_._": {
+            "related": ".pdb;.xml"
+          }
+        }
+      },
+      "AsmResolver.PE/6.0.1": {
+        "type": "package",
+        "dependencies": {
+          "AsmResolver.PE.File": "6.0.1"
+        },
+        "compile": {
+          "lib/net10.0/AsmResolver.PE.dll": {
+            "related": ".pdb;.xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/_._": {
+            "related": ".pdb;.xml"
+          }
+        }
+      },
+      "AsmResolver.PE.File/6.0.1": {
+        "type": "package",
+        "dependencies": {
+          "AsmResolver": "6.0.1"
+        },
+        "compile": {
+          "lib/net10.0/AsmResolver.PE.File.dll": {
+            "related": ".pdb;.xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/_._": {
+            "related": ".pdb;.xml"
+          }
+        }
+      },
+      "AssetRipper.Primitives/3.2.0": {
+        "type": "package",
+        "compile": {
+          "lib/net9.0/AssetRipper.Primitives.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net9.0/AssetRipper.Primitives.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "BepInEx.Core/6.0.0-be.94": {
+        "type": "package",
+        "dependencies": {
+          "HarmonyX": "2.16.1",
+          "MonoMod.Utils": "25.0.14",
+          "SemanticVersioning": "2.0.2"
+        },
+        "compile": {
+          "lib/netstandard2.0/BepInEx.Core.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/netstandard2.0/_._": {
+            "related": ".xml"
+          }
+        }
+      },
+      "BepInEx.Unity.Common/6.0.0-be.94": {
+        "type": "package",
+        "dependencies": {
+          "AssetRipper.Primitives": "3.2.0",
+          "MonoMod.Utils": "25.0.14"
+        },
+        "compile": {
+          "lib/netstandard2.0/BepInEx.Unity.Common.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/netstandard2.0/_._": {
+            "related": ".xml"
+          }
+        }
+      },
+      "BepInEx.Unity.IL2CPP/6.0.0-be.94": {
+        "type": "package",
+        "dependencies": {
+          "BepInEx.Core": "6.0.0-be.94",
+          "BepInEx.Unity.Common": "6.0.0-be.94",
+          "HarmonyX": "2.16.1",
+          "Iced": "1.21.0",
+          "Il2CppInterop.Generator": "1.6.26",
+          "Il2CppInterop.HarmonySupport": "1.6.26",
+          "Il2CppInterop.Runtime": "1.6.26",
+          "Microsoft.Extensions.Logging": "10.0.16",
+          "Microsoft.Extensions.Logging.Abstractions": "10.0.16",
+          "MonoMod.RuntimeDetour": "25.3.6"
+        },
+        "compile": {
+          "lib/net10.0/BepInEx.Unity.IL2CPP.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/_._": {
+            "related": ".xml"
+          }
+        }
+      },
+      "EscapeFromTushonka.GameLibs/1.3.5.1-48982.8": {
+        "type": "package",
+        "dependencies": {
+          "Il2CppInterop.Common": "1.6.26",
+          "Il2CppInterop.Runtime": "1.6.26",
+          "SPTushonka.Analyzers.IL2CPP": "1.3.5.1-48982.8",
+          "UnityEngine.Modules.IL2CPP": "[6000.5.48982.5, 6000.5.48983)"
+        },
+        "compile": {
+          "ref/net10.0/AnimationSystem.Recording.dll": {},
+          "ref/net10.0/AnimationSystem.Types.dll": {},
+          "ref/net10.0/Assembly-CSharp-firstpass.dll": {},
+          "ref/net10.0/Assembly-CSharp.dll": {},
+          "ref/net10.0/BSG.GameSettings.dll": {},
+          "ref/net10.0/BSG.Unity.Wires.dll": {},
+          "ref/net10.0/BitPacking.dll": {},
+          "ref/net10.0/Cinemachine.dll": {},
+          "ref/net10.0/Coffee.SoftMaskForUGUI.R.dll": {},
+          "ref/net10.0/Coffee.SoftMaskForUGUI.dll": {},
+          "ref/net10.0/Comfort.Unity.dll": {},
+          "ref/net10.0/Comfort.dll": {},
+          "ref/net10.0/CommonExtensions.dll": {},
+          "ref/net10.0/CoreServices.dll": {},
+          "ref/net10.0/DOTween.Modules.dll": {},
+          "ref/net10.0/DOTween.dll": {},
+          "ref/net10.0/DependencyManager.dll": {},
+          "ref/net10.0/DissonanceVoip.dll": {},
+          "ref/net10.0/Diz.Binding.dll": {},
+          "ref/net10.0/Diz.Jobs.dll": {},
+          "ref/net10.0/Diz.Resources.dll": {},
+          "ref/net10.0/EFT-Logging.dll": {},
+          "ref/net10.0/FastAnimatorController.PlayableAnimator.dll": {},
+          "ref/net10.0/FilesChecker.dll": {},
+          "ref/net10.0/GlobalEvents.dll": {},
+          "ref/net10.0/Il2CppMicrosoft.Bcl.TimeProvider.dll": {},
+          "ref/net10.0/Il2CppMicrosoft.CSharp.dll": {},
+          "ref/net10.0/Il2CppMicrosoft.Extensions.DependencyInjection.Abstractions.dll": {},
+          "ref/net10.0/Il2CppMicrosoft.Extensions.DependencyInjection.dll": {},
+          "ref/net10.0/Il2CppMicrosoft.Extensions.Logging.Abstractions.dll": {},
+          "ref/net10.0/Il2CppMicrosoft.Extensions.Logging.dll": {},
+          "ref/net10.0/Il2CppMicrosoft.Extensions.Options.dll": {},
+          "ref/net10.0/Il2CppMicrosoft.Extensions.Primitives.dll": {},
+          "ref/net10.0/Il2CppSystem.Data.dll": {},
+          "ref/net10.0/Il2CppSystem.Diagnostics.DiagnosticSource.dll": {},
+          "ref/net10.0/Il2CppSystem.Drawing.dll": {},
+          "ref/net10.0/Il2CppSystem.Globalization.dll": {},
+          "ref/net10.0/Il2CppSystem.IO.Hashing.dll": {},
+          "ref/net10.0/Il2CppSystem.Numerics.dll": {},
+          "ref/net10.0/Il2CppSystem.Runtime.Serialization.dll": {},
+          "ref/net10.0/Il2CppSystem.Text.Encodings.Web.dll": {},
+          "ref/net10.0/Il2CppSystem.Text.Json.dll": {},
+          "ref/net10.0/Il2CppSystem.Threading.Channels.dll": {},
+          "ref/net10.0/Il2CppSystem.Xml.Linq.dll": {},
+          "ref/net10.0/Interpolation.dll": {},
+          "ref/net10.0/ItemComponent.Types.dll": {},
+          "ref/net10.0/ItemTemplate.Types.dll": {},
+          "ref/net10.0/JBooth.MicroSplat.Core.dll": {},
+          "ref/net10.0/LibraryLoaderUtility.dll": {},
+          "ref/net10.0/LoopedQueue.dll": {},
+          "ref/net10.0/Meta.XR.Audio.dll": {},
+          "ref/net10.0/NetworkPackets.Serialization.dll": {},
+          "ref/net10.0/NetworkPackets.dll": {},
+          "ref/net10.0/NewAssembly.dll": {},
+          "ref/net10.0/Newtonsoft.Json.dll": {},
+          "ref/net10.0/ObjectCulling.dll": {},
+          "ref/net10.0/PerfectCulling.Core.dll": {},
+          "ref/net10.0/PerfectCulling.Runtime.dll": {},
+          "ref/net10.0/PerfectCulling.Shared.dll": {},
+          "ref/net10.0/PlayerEnums.dll": {},
+          "ref/net10.0/PoolTools.dll": {},
+          "ref/net10.0/ProfilingTools.dll": {},
+          "ref/net10.0/RenderStack.dll": {},
+          "ref/net10.0/RootMotionTable.dll": {},
+          "ref/net10.0/Sirenix.OdinInspector.Attributes.dll": {},
+          "ref/net10.0/Sirenix.Serialization.Config.dll": {},
+          "ref/net10.0/Sirenix.Serialization.dll": {},
+          "ref/net10.0/Sirenix.Utilities.dll": {},
+          "ref/net10.0/Unity.AI.Navigation.dll": {},
+          "ref/net10.0/Unity.Burst.Unsafe.dll": {},
+          "ref/net10.0/Unity.Burst.dll": {},
+          "ref/net10.0/Unity.Collections.LowLevel.ILSupport.dll": {},
+          "ref/net10.0/Unity.Collections.dll": {},
+          "ref/net10.0/Unity.InternalAPIEngineBridge.004.dll": {},
+          "ref/net10.0/Unity.MemoryProfiler.dll": {},
+          "ref/net10.0/Unity.ScriptableBuildPipeline.dll": {},
+          "ref/net10.0/Unity.TextMeshPro.dll": {},
+          "ref/net10.0/Unity.Timeline.dll": {},
+          "ref/net10.0/UnityAsyncOperationsExtensions.dll": {},
+          "ref/net10.0/UnityProfilerWrapper.dll": {},
+          "ref/net10.0/Utf8StringInterpolation.dll": {},
+          "ref/net10.0/Utils.dll": {},
+          "ref/net10.0/Vuplex.WebView.dll": {},
+          "ref/net10.0/Vuplex.WebViewDemos.dll": {},
+          "ref/net10.0/ZLogger.dll": {},
+          "ref/net10.0/bsg.componentace.compression.libs.zlib.dll": {},
+          "ref/net10.0/bsg.console.core.dll": {},
+          "ref/net10.0/bsg.microsoft.extensions.objectpool.dll": {},
+          "ref/net10.0/bsg.system.buffers.dll": {},
+          "ref/net10.0/com.nvidia.reflex.Runtime.dll": {},
+          "ref/net10.0/com.rlabrecque.steamworks.net.dll": {},
+          "ref/net10.0/kcp.dll": {},
+          "ref/net10.0/uLipSync.Runtime.dll": {},
+          "ref/net10.0/websocket-sharp.dll": {},
+          "ref/net10.0/where-allocations.dll": {}
+        }
+      },
+      "HarmonyX/2.16.1": {
+        "type": "package",
+        "dependencies": {
+          "MonoMod.RuntimeDetour": "25.3.4"
+        },
+        "compile": {
+          "lib/netstandard2.0/0Harmony.dll": {
+            "related": ".pdb;.xml"
+          }
+        },
+        "runtime": {
+          "lib/netstandard2.0/_._": {
+            "related": ".pdb;.xml"
+          }
+        }
+      },
+      "Iced/1.21.0": {
+        "type": "package",
+        "compile": {
+          "lib/netstandard2.1/Iced.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/netstandard2.1/Iced.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "Il2CppInterop.Common/1.6.26": {
+        "type": "package",
+        "dependencies": {
+          "Iced": "1.17.0",
+          "Microsoft.Extensions.Logging.Abstractions": "10.0.12"
+        },
+        "compile": {
+          "lib/netstandard2.0/Il2CppInterop.Common.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/netstandard2.0/Il2CppInterop.Common.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "Il2CppInterop.Generator/1.6.26": {
+        "type": "package",
+        "dependencies": {
+          "AsmResolver.DotNet": "6.0.1",
+          "Il2CppInterop.Common": "1.6.26",
+          "MonoMod.Backports": "1.1.2"
+        },
+        "compile": {
+          "lib/netstandard2.1/Il2CppInterop.Generator.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/netstandard2.1/_._": {
+            "related": ".xml"
+          }
+        }
+      },
+      "Il2CppInterop.HarmonySupport/1.6.26": {
+        "type": "package",
+        "dependencies": {
+          "HarmonyX": "2.16.1",
+          "Il2CppInterop.Runtime": "1.6.26"
+        },
+        "compile": {
+          "lib/net10.0/Il2CppInterop.HarmonySupport.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/_._": {
+            "related": ".xml"
+          }
+        }
+      },
+      "Il2CppInterop.Runtime/1.6.26": {
+        "type": "package",
+        "dependencies": {
+          "AssetRipper.Primitives": "3.2.0",
+          "Iced": "1.17.0",
+          "Il2CppInterop.Common": "1.6.26"
+        },
+        "compile": {
+          "lib/net10.0/Il2CppInterop.Runtime.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/Il2CppInterop.Runtime.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "IsExternalInit/1.0.3": {
+        "type": "package",
+        "contentFiles": {
+          "contentFiles/any/any/_._": {
+            "buildAction": "None",
+            "codeLanguage": "any",
+            "copyToOutput": false
+          }
+        },
+        "build": {
+          "build/_._": {}
+        }
+      },
+      "Microsoft.Extensions.DependencyInjection/10.0.16": {
+        "type": "package",
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.16"
+        },
+        "compile": {
+          "lib/net10.0/Microsoft.Extensions.DependencyInjection.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/_._": {
+            "related": ".xml"
+          }
+        },
+        "build": {
+          "buildTransitive/net8.0/_._": {}
+        }
+      },
+      "Microsoft.Extensions.DependencyInjection.Abstractions/10.0.16": {
+        "type": "package",
+        "compile": {
+          "lib/net10.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll": {
+            "related": ".xml"
+          }
+        },
+        "build": {
+          "buildTransitive/net8.0/_._": {}
+        }
+      },
+      "Microsoft.Extensions.Logging/10.0.16": {
+        "type": "package",
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection": "10.0.16",
+          "Microsoft.Extensions.Logging.Abstractions": "10.0.16",
+          "Microsoft.Extensions.Options": "10.0.16"
+        },
+        "compile": {
+          "lib/net10.0/Microsoft.Extensions.Logging.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/_._": {
+            "related": ".xml"
+          }
+        },
+        "build": {
+          "buildTransitive/net8.0/_._": {}
+        }
+      },
+      "Microsoft.Extensions.Logging.Abstractions/10.0.16": {
+        "type": "package",
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.16"
+        },
+        "compile": {
+          "lib/net10.0/Microsoft.Extensions.Logging.Abstractions.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.Logging.Abstractions.dll": {
+            "related": ".xml"
+          }
+        },
+        "build": {
+          "buildTransitive/net8.0/Microsoft.Extensions.Logging.Abstractions.targets": {}
+        }
+      },
+      "Microsoft.Extensions.Options/10.0.16": {
+        "type": "package",
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.16",
+          "Microsoft.Extensions.Primitives": "10.0.16"
+        },
+        "compile": {
+          "lib/net10.0/Microsoft.Extensions.Options.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/_._": {
+            "related": ".xml"
+          }
+        },
+        "build": {
+          "buildTransitive/net8.0/_._": {}
+        }
+      },
+      "Microsoft.Extensions.Primitives/10.0.16": {
+        "type": "package",
+        "compile": {
+          "lib/net10.0/Microsoft.Extensions.Primitives.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/_._": {
+            "related": ".xml"
+          }
+        },
+        "build": {
+          "buildTransitive/net8.0/_._": {}
+        }
+      },
+      "Mono.Cecil/0.11.6": {
+        "type": "package",
+        "compile": {
+          "lib/netstandard2.0/Mono.Cecil.Mdb.dll": {
+            "related": ".pdb"
+          },
+          "lib/netstandard2.0/Mono.Cecil.Pdb.dll": {
+            "related": ".pdb"
+          },
+          "lib/netstandard2.0/Mono.Cecil.Rocks.dll": {
+            "related": ".pdb"
+          },
+          "lib/netstandard2.0/Mono.Cecil.dll": {
+            "related": ".Mdb.pdb;.pdb;.Pdb.pdb;.Rocks.pdb"
+          }
+        },
+        "runtime": {
+          "lib/netstandard2.0/_._": {
+            "related": ".Mdb.pdb;.pdb;.Pdb.pdb;.Rocks.pdb"
+          }
+        }
+      },
+      "MonoMod.Backports/1.1.2": {
+        "type": "package",
+        "dependencies": {
+          "MonoMod.ILHelpers": "1.1.0"
+        },
+        "compile": {
+          "lib/net8.0/MonoMod.Backports.dll": {
+            "related": ".pdb;.xml"
+          }
+        },
+        "runtime": {
+          "lib/net8.0/_._": {
+            "related": ".pdb;.xml"
+          }
+        }
+      },
+      "MonoMod.Core/1.3.6": {
+        "type": "package",
+        "dependencies": {
+          "Mono.Cecil": "0.11.6",
+          "MonoMod.Backports": "1.1.2",
+          "MonoMod.ILHelpers": "1.1.0",
+          "MonoMod.Utils": "25.0.14"
+        },
+        "compile": {
+          "lib/net10.0/MonoMod.Core.dll": {
+            "related": ".pdb;.xml"
+          },
+          "lib/net10.0/MonoMod.Iced.dll": {
+            "related": ".pdb;.xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/_._": {
+            "related": ".pdb;.xml"
+          }
+        },
+        "build": {
+          "buildTransitive/_._": {}
+        }
+      },
+      "MonoMod.ILHelpers/1.1.0": {
+        "type": "package",
+        "compile": {
+          "lib/net8.0/MonoMod.ILHelpers.dll": {
+            "related": ".pdb"
+          }
+        },
+        "runtime": {
+          "lib/net8.0/_._": {
+            "related": ".pdb"
+          }
+        }
+      },
+      "MonoMod.RuntimeDetour/25.3.6": {
+        "type": "package",
+        "dependencies": {
+          "Mono.Cecil": "0.11.6",
+          "MonoMod.Backports": "1.1.2",
+          "MonoMod.Core": "1.3.6",
+          "MonoMod.ILHelpers": "1.1.0",
+          "MonoMod.Utils": "25.0.14"
+        },
+        "compile": {
+          "lib/net10.0/MonoMod.RuntimeDetour.dll": {
+            "related": ".pdb;.xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/_._": {
+            "related": ".pdb;.xml"
+          }
+        },
+        "build": {
+          "buildTransitive/_._": {}
+        }
+      },
+      "MonoMod.Utils/25.0.14": {
+        "type": "package",
+        "dependencies": {
+          "Mono.Cecil": "0.11.6",
+          "MonoMod.Backports": "1.1.2",
+          "MonoMod.ILHelpers": "1.1.0"
+        },
+        "compile": {
+          "lib/net10.0/MonoMod.Utils.dll": {
+            "related": ".pdb;.xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/_._": {
+            "related": ".pdb;.xml"
+          }
+        }
+      },
+      "SemanticVersioning/2.0.2": {
+        "type": "package",
+        "compile": {
+          "lib/netstandard2.0/SemanticVersioning.dll": {}
+        },
+        "runtime": {
+          "lib/netstandard2.0/_._": {}
+        }
+      },
+      "SPTushonka.Analyzers.IL2CPP/1.3.5.1-48982.8": {
+        "type": "package"
+      },
+      "SPTushonka.Modules/5.0.0": {
+        "type": "package",
+        "compile": {
+          "lib/net10.0/SPTushonka.Common.dll": {},
+          "lib/net10.0/SPTushonka.Core.dll": {},
+          "lib/net10.0/SPTushonka.Custom.dll": {},
+          "lib/net10.0/SPTushonka.Debugging.dll": {},
+          "lib/net10.0/SPTushonka.Reflection.dll": {},
+          "lib/net10.0/SPTushonka.SinglePlayer.dll": {},
+          "lib/net10.0/sptushonka-prepatch.dll": {}
+        },
+        "runtime": {
+          "lib/net10.0/_._": {}
+        }
+      },
+      "UnityEngine.Modules.IL2CPP/6000.5.48982.5": {
+        "type": "package",
+        "dependencies": {
+          "Il2CppInterop.Common": "1.6.26",
+          "Il2CppInterop.Runtime": "1.6.26"
+        },
+        "compile": {
+          "ref/net10.0/Il2CppMono.Security.dll": {},
+          "ref/net10.0/Il2CppSystem.Configuration.dll": {},
+          "ref/net10.0/Il2CppSystem.Core.dll": {},
+          "ref/net10.0/Il2CppSystem.Runtime.CompilerServices.Unsafe.dll": {},
+          "ref/net10.0/Il2CppSystem.Xml.dll": {},
+          "ref/net10.0/Il2CppSystem.dll": {},
+          "ref/net10.0/Il2Cppmscorlib.dll": {},
+          "ref/net10.0/Unity.Scripting.dll": {},
+          "ref/net10.0/UnityEngine.AIModule.dll": {},
+          "ref/net10.0/UnityEngine.AccessibilityModule.dll": {},
+          "ref/net10.0/UnityEngine.AdaptivePerformanceModule.dll": {},
+          "ref/net10.0/UnityEngine.AndroidJNIModule.dll": {},
+          "ref/net10.0/UnityEngine.AnimationModule.dll": {},
+          "ref/net10.0/UnityEngine.AssetBundleModule.dll": {},
+          "ref/net10.0/UnityEngine.AudioModule.dll": {},
+          "ref/net10.0/UnityEngine.ClothModule.dll": {},
+          "ref/net10.0/UnityEngine.ClusterInputModule.dll": {},
+          "ref/net10.0/UnityEngine.ClusterRendererModule.dll": {},
+          "ref/net10.0/UnityEngine.ContentLoadModule.dll": {},
+          "ref/net10.0/UnityEngine.CoreModule.dll": {},
+          "ref/net10.0/UnityEngine.CrashReportingModule.dll": {},
+          "ref/net10.0/UnityEngine.DSPGraphModule.dll": {},
+          "ref/net10.0/UnityEngine.DirectorModule.dll": {},
+          "ref/net10.0/UnityEngine.GIModule.dll": {},
+          "ref/net10.0/UnityEngine.GameCenterModule.dll": {},
+          "ref/net10.0/UnityEngine.GraphicsStateCollectionSerializerModule.dll": {},
+          "ref/net10.0/UnityEngine.GridModule.dll": {},
+          "ref/net10.0/UnityEngine.HierarchyCoreModule.dll": {},
+          "ref/net10.0/UnityEngine.HierarchyModule.dll": {},
+          "ref/net10.0/UnityEngine.HotReloadModule.dll": {},
+          "ref/net10.0/UnityEngine.IMGUIModule.dll": {},
+          "ref/net10.0/UnityEngine.IdentifiersModule.dll": {},
+          "ref/net10.0/UnityEngine.ImageConversionModule.dll": {},
+          "ref/net10.0/UnityEngine.InputForUIModule.dll": {},
+          "ref/net10.0/UnityEngine.InputLegacyModule.dll": {},
+          "ref/net10.0/UnityEngine.InputModule.dll": {},
+          "ref/net10.0/UnityEngine.JSONSerializeModule.dll": {},
+          "ref/net10.0/UnityEngine.LocalizationModule.dll": {},
+          "ref/net10.0/UnityEngine.MarshallingModule.dll": {},
+          "ref/net10.0/UnityEngine.MathematicsModule.dll": {},
+          "ref/net10.0/UnityEngine.MultiplayerModule.dll": {},
+          "ref/net10.0/UnityEngine.ParticleSystemModule.dll": {},
+          "ref/net10.0/UnityEngine.PerformanceReportingModule.dll": {},
+          "ref/net10.0/UnityEngine.Physics2DModule.dll": {},
+          "ref/net10.0/UnityEngine.PhysicsBackendPhysXModule.dll": {},
+          "ref/net10.0/UnityEngine.PhysicsCore2DModule.dll": {},
+          "ref/net10.0/UnityEngine.PhysicsModule.dll": {},
+          "ref/net10.0/UnityEngine.PropertiesModule.dll": {},
+          "ref/net10.0/UnityEngine.RenderAs2DModule.dll": {},
+          "ref/net10.0/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll": {},
+          "ref/net10.0/UnityEngine.ScreenCaptureModule.dll": {},
+          "ref/net10.0/UnityEngine.ScriptingModule.dll": {},
+          "ref/net10.0/UnityEngine.ShaderVariantAnalyticsModule.dll": {},
+          "ref/net10.0/UnityEngine.SharedInternalsModule.dll": {},
+          "ref/net10.0/UnityEngine.SpriteMaskModule.dll": {},
+          "ref/net10.0/UnityEngine.SpriteShapeModule.dll": {},
+          "ref/net10.0/UnityEngine.StreamingModule.dll": {},
+          "ref/net10.0/UnityEngine.SubstanceModule.dll": {},
+          "ref/net10.0/UnityEngine.SubsystemsModule.dll": {},
+          "ref/net10.0/UnityEngine.TLSModule.dll": {},
+          "ref/net10.0/UnityEngine.TerrainModule.dll": {},
+          "ref/net10.0/UnityEngine.TerrainPhysicsModule.dll": {},
+          "ref/net10.0/UnityEngine.TextCoreFontEngineModule.dll": {},
+          "ref/net10.0/UnityEngine.TextCoreTextEngineModule.dll": {},
+          "ref/net10.0/UnityEngine.TextRenderingModule.dll": {},
+          "ref/net10.0/UnityEngine.TilemapModule.dll": {},
+          "ref/net10.0/UnityEngine.U2DRuntimeModule.dll": {},
+          "ref/net10.0/UnityEngine.UI.dll": {},
+          "ref/net10.0/UnityEngine.UIElementsModule.dll": {},
+          "ref/net10.0/UnityEngine.UIModule.dll": {},
+          "ref/net10.0/UnityEngine.UmbraModule.dll": {},
+          "ref/net10.0/UnityEngine.UnityAnalyticsCommonModule.dll": {},
+          "ref/net10.0/UnityEngine.UnityAnalyticsModule.dll": {},
+          "ref/net10.0/UnityEngine.UnityConnectModule.dll": {},
+          "ref/net10.0/UnityEngine.UnityConsentModule.dll": {},
+          "ref/net10.0/UnityEngine.UnityCurlModule.dll": {},
+          "ref/net10.0/UnityEngine.UnityWebRequestAssetBundleModule.dll": {},
+          "ref/net10.0/UnityEngine.UnityWebRequestAudioModule.dll": {},
+          "ref/net10.0/UnityEngine.UnityWebRequestModule.dll": {},
+          "ref/net10.0/UnityEngine.UnityWebRequestTextureModule.dll": {},
+          "ref/net10.0/UnityEngine.UnityWebRequestWWWModule.dll": {},
+          "ref/net10.0/UnityEngine.VFXModule.dll": {},
+          "ref/net10.0/UnityEngine.VectorGraphicsModule.dll": {},
+          "ref/net10.0/UnityEngine.VehiclesModule.dll": {},
+          "ref/net10.0/UnityEngine.VideoModule.dll": {},
+          "ref/net10.0/UnityEngine.VirtualTexturingModule.dll": {},
+          "ref/net10.0/UnityEngine.WindModule.dll": {},
+          "ref/net10.0/UnityEngine.XRModule.dll": {},
+          "ref/net10.0/UnityEngine.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "AsmResolver/6.0.1": {
+      "sha512": "2+MlgBd4R5jv+kACL4CB4Jvd9xqmXLIn27nYNQvv98oQ5707D9ule3Kjtf65A0Lha7R64KZQYTrqAxlm0oQU8g==",
+      "type": "package",
+      "path": "asmresolver/6.0.1",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "asmresolver.6.0.1.nupkg.sha512",
+        "asmresolver.nuspec",
+        "lib/net10.0/AsmResolver.dll",
+        "lib/net10.0/AsmResolver.pdb",
+        "lib/net10.0/AsmResolver.xml",
+        "lib/net35/AsmResolver.dll",
+        "lib/net35/AsmResolver.pdb",
+        "lib/net35/AsmResolver.xml",
+        "lib/net462/AsmResolver.dll",
+        "lib/net462/AsmResolver.pdb",
+        "lib/net462/AsmResolver.xml",
+        "lib/net472/AsmResolver.dll",
+        "lib/net472/AsmResolver.pdb",
+        "lib/net472/AsmResolver.xml",
+        "lib/net6.0/AsmResolver.dll",
+        "lib/net6.0/AsmResolver.pdb",
+        "lib/net6.0/AsmResolver.xml",
+        "lib/net8.0/AsmResolver.dll",
+        "lib/net8.0/AsmResolver.pdb",
+        "lib/net8.0/AsmResolver.xml",
+        "lib/net9.0/AsmResolver.dll",
+        "lib/net9.0/AsmResolver.pdb",
+        "lib/net9.0/AsmResolver.xml",
+        "lib/netcoreapp3.1/AsmResolver.dll",
+        "lib/netcoreapp3.1/AsmResolver.pdb",
+        "lib/netcoreapp3.1/AsmResolver.xml",
+        "lib/netstandard2.0/AsmResolver.dll",
+        "lib/netstandard2.0/AsmResolver.pdb",
+        "lib/netstandard2.0/AsmResolver.xml",
+        "lib/netstandard2.1/AsmResolver.dll",
+        "lib/netstandard2.1/AsmResolver.pdb",
+        "lib/netstandard2.1/AsmResolver.xml"
+      ]
+    },
+    "AsmResolver.DotNet/6.0.1": {
+      "sha512": "npVfl5ar/5rVceEVc+IMbti1WViBmPTqRPCQHqL9PtidHpLzcHrY82CL9Tep+DVsZ/++4gzFdHqndRjbb0hBkg==",
+      "type": "package",
+      "path": "asmresolver.dotnet/6.0.1",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "asmresolver.dotnet.6.0.1.nupkg.sha512",
+        "asmresolver.dotnet.nuspec",
+        "lib/net10.0/AsmResolver.DotNet.dll",
+        "lib/net10.0/AsmResolver.DotNet.pdb",
+        "lib/net10.0/AsmResolver.DotNet.xml",
+        "lib/net35/AsmResolver.DotNet.dll",
+        "lib/net35/AsmResolver.DotNet.pdb",
+        "lib/net35/AsmResolver.DotNet.xml",
+        "lib/net462/AsmResolver.DotNet.dll",
+        "lib/net462/AsmResolver.DotNet.pdb",
+        "lib/net462/AsmResolver.DotNet.xml",
+        "lib/net472/AsmResolver.DotNet.dll",
+        "lib/net472/AsmResolver.DotNet.pdb",
+        "lib/net472/AsmResolver.DotNet.xml",
+        "lib/net6.0/AsmResolver.DotNet.dll",
+        "lib/net6.0/AsmResolver.DotNet.pdb",
+        "lib/net6.0/AsmResolver.DotNet.xml",
+        "lib/net8.0/AsmResolver.DotNet.dll",
+        "lib/net8.0/AsmResolver.DotNet.pdb",
+        "lib/net8.0/AsmResolver.DotNet.xml",
+        "lib/net9.0/AsmResolver.DotNet.dll",
+        "lib/net9.0/AsmResolver.DotNet.pdb",
+        "lib/net9.0/AsmResolver.DotNet.xml",
+        "lib/netcoreapp3.1/AsmResolver.DotNet.dll",
+        "lib/netcoreapp3.1/AsmResolver.DotNet.pdb",
+        "lib/netcoreapp3.1/AsmResolver.DotNet.xml",
+        "lib/netstandard2.0/AsmResolver.DotNet.dll",
+        "lib/netstandard2.0/AsmResolver.DotNet.pdb",
+        "lib/netstandard2.0/AsmResolver.DotNet.xml",
+        "lib/netstandard2.1/AsmResolver.DotNet.dll",
+        "lib/netstandard2.1/AsmResolver.DotNet.pdb",
+        "lib/netstandard2.1/AsmResolver.DotNet.xml"
+      ]
+    },
+    "AsmResolver.PE/6.0.1": {
+      "sha512": "n8mkaymM3P6b3HsTvLACSpPVnAf0n7gJEkrad4M1F5zwEN003T+nMeR6iM17AFEgVt+vTV2GQ6/0ZjHEASn81g==",
+      "type": "package",
+      "path": "asmresolver.pe/6.0.1",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "asmresolver.pe.6.0.1.nupkg.sha512",
+        "asmresolver.pe.nuspec",
+        "lib/net10.0/AsmResolver.PE.dll",
+        "lib/net10.0/AsmResolver.PE.pdb",
+        "lib/net10.0/AsmResolver.PE.xml",
+        "lib/net35/AsmResolver.PE.dll",
+        "lib/net35/AsmResolver.PE.pdb",
+        "lib/net35/AsmResolver.PE.xml",
+        "lib/net462/AsmResolver.PE.dll",
+        "lib/net462/AsmResolver.PE.pdb",
+        "lib/net462/AsmResolver.PE.xml",
+        "lib/net472/AsmResolver.PE.dll",
+        "lib/net472/AsmResolver.PE.pdb",
+        "lib/net472/AsmResolver.PE.xml",
+        "lib/net6.0/AsmResolver.PE.dll",
+        "lib/net6.0/AsmResolver.PE.pdb",
+        "lib/net6.0/AsmResolver.PE.xml",
+        "lib/net8.0/AsmResolver.PE.dll",
+        "lib/net8.0/AsmResolver.PE.pdb",
+        "lib/net8.0/AsmResolver.PE.xml",
+        "lib/net9.0/AsmResolver.PE.dll",
+        "lib/net9.0/AsmResolver.PE.pdb",
+        "lib/net9.0/AsmResolver.PE.xml",
+        "lib/netcoreapp3.1/AsmResolver.PE.dll",
+        "lib/netcoreapp3.1/AsmResolver.PE.pdb",
+        "lib/netcoreapp3.1/AsmResolver.PE.xml",
+        "lib/netstandard2.0/AsmResolver.PE.dll",
+        "lib/netstandard2.0/AsmResolver.PE.pdb",
+        "lib/netstandard2.0/AsmResolver.PE.xml",
+        "lib/netstandard2.1/AsmResolver.PE.dll",
+        "lib/netstandard2.1/AsmResolver.PE.pdb",
+        "lib/netstandard2.1/AsmResolver.PE.xml"
+      ]
+    },
+    "AsmResolver.PE.File/6.0.1": {
+      "sha512": "aHHgIq9SRMAktSuhPH5gXJfB+cCCyGtEaGuilrTfk0Q5A/4AYRNPTDffVSTdsicXw0Orc1lSArNYEoPTHuJFvg==",
+      "type": "package",
+      "path": "asmresolver.pe.file/6.0.1",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "asmresolver.pe.file.6.0.1.nupkg.sha512",
+        "asmresolver.pe.file.nuspec",
+        "lib/net10.0/AsmResolver.PE.File.dll",
+        "lib/net10.0/AsmResolver.PE.File.pdb",
+        "lib/net10.0/AsmResolver.PE.File.xml",
+        "lib/net35/AsmResolver.PE.File.dll",
+        "lib/net35/AsmResolver.PE.File.pdb",
+        "lib/net35/AsmResolver.PE.File.xml",
+        "lib/net462/AsmResolver.PE.File.dll",
+        "lib/net462/AsmResolver.PE.File.pdb",
+        "lib/net462/AsmResolver.PE.File.xml",
+        "lib/net472/AsmResolver.PE.File.dll",
+        "lib/net472/AsmResolver.PE.File.pdb",
+        "lib/net472/AsmResolver.PE.File.xml",
+        "lib/net6.0/AsmResolver.PE.File.dll",
+        "lib/net6.0/AsmResolver.PE.File.pdb",
+        "lib/net6.0/AsmResolver.PE.File.xml",
+        "lib/net8.0/AsmResolver.PE.File.dll",
+        "lib/net8.0/AsmResolver.PE.File.pdb",
+        "lib/net8.0/AsmResolver.PE.File.xml",
+        "lib/net9.0/AsmResolver.PE.File.dll",
+        "lib/net9.0/AsmResolver.PE.File.pdb",
+        "lib/net9.0/AsmResolver.PE.File.xml",
+        "lib/netcoreapp3.1/AsmResolver.PE.File.dll",
+        "lib/netcoreapp3.1/AsmResolver.PE.File.pdb",
+        "lib/netcoreapp3.1/AsmResolver.PE.File.xml",
+        "lib/netstandard2.0/AsmResolver.PE.File.dll",
+        "lib/netstandard2.0/AsmResolver.PE.File.pdb",
+        "lib/netstandard2.0/AsmResolver.PE.File.xml",
+        "lib/netstandard2.1/AsmResolver.PE.File.dll",
+        "lib/netstandard2.1/AsmResolver.PE.File.pdb",
+        "lib/netstandard2.1/AsmResolver.PE.File.xml"
+      ]
+    },
+    "AssetRipper.Primitives/3.2.0": {
+      "sha512": "UtDpl72yG5/KUj3BsNP7k2sF13nqqeaJ4sTANZZd/gb+t9YULYYzcyNfxuvdptenlsQIUBmMwTVHUn6TZ61Jqg==",
+      "type": "package",
+      "path": "assetripper.primitives/3.2.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "assetripper.primitives.3.2.0.nupkg.sha512",
+        "assetripper.primitives.nuspec",
+        "lib/net35/AssetRipper.Primitives.dll",
+        "lib/net35/AssetRipper.Primitives.xml",
+        "lib/net40/AssetRipper.Primitives.dll",
+        "lib/net40/AssetRipper.Primitives.xml",
+        "lib/net461/AssetRipper.Primitives.dll",
+        "lib/net461/AssetRipper.Primitives.xml",
+        "lib/net5.0/AssetRipper.Primitives.dll",
+        "lib/net5.0/AssetRipper.Primitives.xml",
+        "lib/net6.0/AssetRipper.Primitives.dll",
+        "lib/net6.0/AssetRipper.Primitives.xml",
+        "lib/net7.0/AssetRipper.Primitives.dll",
+        "lib/net7.0/AssetRipper.Primitives.xml",
+        "lib/net8.0/AssetRipper.Primitives.dll",
+        "lib/net8.0/AssetRipper.Primitives.xml",
+        "lib/net9.0/AssetRipper.Primitives.dll",
+        "lib/net9.0/AssetRipper.Primitives.xml",
+        "lib/netstandard2.0/AssetRipper.Primitives.dll",
+        "lib/netstandard2.0/AssetRipper.Primitives.xml"
+      ]
+    },
+    "BepInEx.Core/6.0.0-be.94": {
+      "sha512": "FyD/rYTYOIx7MpQENmv22hsUJESzSPrwg4YE5B+IU3ZNUjz/kyYrWasI4XkBo3QX8+1kWy47Q6Q8qbbX9CWIwQ==",
+      "type": "package",
+      "path": "bepinex.core/6.0.0-be.94",
+      "files": [
+        ".nupkg.metadata",
+        "bepinex.core.6.0.0-be.94.nupkg.sha512",
+        "bepinex.core.nuspec",
+        "lib/net35/BepInEx.Core.dll",
+        "lib/net35/BepInEx.Core.xml",
+        "lib/netstandard2.0/BepInEx.Core.dll",
+        "lib/netstandard2.0/BepInEx.Core.xml",
+        "logo.png"
+      ]
+    },
+    "BepInEx.Unity.Common/6.0.0-be.94": {
+      "sha512": "4OiBHbyDluxViIbBSek77DvTq+5RY6iWxr4s95+TEllNaNKrl0ZM+weRCSVZAf0gKhOcIiHLDMhCkR1lTiE12w==",
+      "type": "package",
+      "path": "bepinex.unity.common/6.0.0-be.94",
+      "files": [
+        ".nupkg.metadata",
+        "bepinex.unity.common.6.0.0-be.94.nupkg.sha512",
+        "bepinex.unity.common.nuspec",
+        "lib/net35/BepInEx.Unity.Common.dll",
+        "lib/net35/BepInEx.Unity.Common.xml",
+        "lib/netstandard2.0/BepInEx.Unity.Common.dll",
+        "lib/netstandard2.0/BepInEx.Unity.Common.xml",
+        "logo.png"
+      ]
+    },
+    "BepInEx.Unity.IL2CPP/6.0.0-be.94": {
+      "sha512": "7HKT8UvqlJV4rE1eKpPapLFQUKVx5P5ooTCOKv9nE9wvZFB0bkqbVQjDzIcurbwtGjwweDq4sNH0UP+Tbn1A/w==",
+      "type": "package",
+      "path": "bepinex.unity.il2cpp/6.0.0-be.94",
+      "files": [
+        ".nupkg.metadata",
+        "bepinex.unity.il2cpp.6.0.0-be.94.nupkg.sha512",
+        "bepinex.unity.il2cpp.nuspec",
+        "lib/net10.0/BepInEx.Unity.IL2CPP.dll",
+        "lib/net10.0/BepInEx.Unity.IL2CPP.xml",
+        "logo.png"
+      ]
+    },
+    "EscapeFromTushonka.GameLibs/1.3.5.1-48982.8": {
+      "sha512": "NyfDIzzDiUhyE/JyzvnRHZVCOi6ixWNedE8S4avpu/3gdt7782B9ICqk2Pj6RshKNbFsHdp5l6JTetNV6dZKzQ==",
+      "type": "package",
+      "path": "escapefromtushonka.gamelibs/1.3.5.1-48982.8",
+      "files": [
+        ".nupkg.metadata",
+        "escapefromtushonka.gamelibs.1.3.5.1-48982.8.nupkg.sha512",
+        "escapefromtushonka.gamelibs.nuspec",
+        "ref/net10.0/AnimationSystem.Recording.dll",
+        "ref/net10.0/AnimationSystem.Types.dll",
+        "ref/net10.0/Assembly-CSharp-firstpass.dll",
+        "ref/net10.0/Assembly-CSharp.dll",
+        "ref/net10.0/BSG.GameSettings.dll",
+        "ref/net10.0/BSG.Unity.Wires.dll",
+        "ref/net10.0/BitPacking.dll",
+        "ref/net10.0/Cinemachine.dll",
+        "ref/net10.0/Coffee.SoftMaskForUGUI.R.dll",
+        "ref/net10.0/Coffee.SoftMaskForUGUI.dll",
+        "ref/net10.0/Comfort.Unity.dll",
+        "ref/net10.0/Comfort.dll",
+        "ref/net10.0/CommonExtensions.dll",
+        "ref/net10.0/CoreServices.dll",
+        "ref/net10.0/DOTween.Modules.dll",
+        "ref/net10.0/DOTween.dll",
+        "ref/net10.0/DependencyManager.dll",
+        "ref/net10.0/DissonanceVoip.dll",
+        "ref/net10.0/Diz.Binding.dll",
+        "ref/net10.0/Diz.Jobs.dll",
+        "ref/net10.0/Diz.Resources.dll",
+        "ref/net10.0/EFT-Logging.dll",
+        "ref/net10.0/FastAnimatorController.PlayableAnimator.dll",
+        "ref/net10.0/FilesChecker.dll",
+        "ref/net10.0/GlobalEvents.dll",
+        "ref/net10.0/Il2CppMicrosoft.Bcl.TimeProvider.dll",
+        "ref/net10.0/Il2CppMicrosoft.CSharp.dll",
+        "ref/net10.0/Il2CppMicrosoft.Extensions.DependencyInjection.Abstractions.dll",
+        "ref/net10.0/Il2CppMicrosoft.Extensions.DependencyInjection.dll",
+        "ref/net10.0/Il2CppMicrosoft.Extensions.Logging.Abstractions.dll",
+        "ref/net10.0/Il2CppMicrosoft.Extensions.Logging.dll",
+        "ref/net10.0/Il2CppMicrosoft.Extensions.Options.dll",
+        "ref/net10.0/Il2CppMicrosoft.Extensions.Primitives.dll",
+        "ref/net10.0/Il2CppSystem.Data.dll",
+        "ref/net10.0/Il2CppSystem.Diagnostics.DiagnosticSource.dll",
+        "ref/net10.0/Il2CppSystem.Drawing.dll",
+        "ref/net10.0/Il2CppSystem.Globalization.dll",
+        "ref/net10.0/Il2CppSystem.IO.Hashing.dll",
+        "ref/net10.0/Il2CppSystem.Numerics.dll",
+        "ref/net10.0/Il2CppSystem.Runtime.Serialization.dll",
+        "ref/net10.0/Il2CppSystem.Text.Encodings.Web.dll",
+        "ref/net10.0/Il2CppSystem.Text.Json.dll",
+        "ref/net10.0/Il2CppSystem.Threading.Channels.dll",
+        "ref/net10.0/Il2CppSystem.Xml.Linq.dll",
+        "ref/net10.0/Interpolation.dll",
+        "ref/net10.0/ItemComponent.Types.dll",
+        "ref/net10.0/ItemTemplate.Types.dll",
+        "ref/net10.0/JBooth.MicroSplat.Core.dll",
+        "ref/net10.0/LibraryLoaderUtility.dll",
+        "ref/net10.0/LoopedQueue.dll",
+        "ref/net10.0/Meta.XR.Audio.dll",
+        "ref/net10.0/NetworkPackets.Serialization.dll",
+        "ref/net10.0/NetworkPackets.dll",
+        "ref/net10.0/NewAssembly.dll",
+        "ref/net10.0/Newtonsoft.Json.dll",
+        "ref/net10.0/ObjectCulling.dll",
+        "ref/net10.0/PerfectCulling.Core.dll",
+        "ref/net10.0/PerfectCulling.Runtime.dll",
+        "ref/net10.0/PerfectCulling.Shared.dll",
+        "ref/net10.0/PlayerEnums.dll",
+        "ref/net10.0/PoolTools.dll",
+        "ref/net10.0/ProfilingTools.dll",
+        "ref/net10.0/RenderStack.dll",
+        "ref/net10.0/RootMotionTable.dll",
+        "ref/net10.0/Sirenix.OdinInspector.Attributes.dll",
+        "ref/net10.0/Sirenix.Serialization.Config.dll",
+        "ref/net10.0/Sirenix.Serialization.dll",
+        "ref/net10.0/Sirenix.Utilities.dll",
+        "ref/net10.0/Unity.AI.Navigation.dll",
+        "ref/net10.0/Unity.Burst.Unsafe.dll",
+        "ref/net10.0/Unity.Burst.dll",
+        "ref/net10.0/Unity.Collections.LowLevel.ILSupport.dll",
+        "ref/net10.0/Unity.Collections.dll",
+        "ref/net10.0/Unity.InternalAPIEngineBridge.004.dll",
+        "ref/net10.0/Unity.MemoryProfiler.dll",
+        "ref/net10.0/Unity.ScriptableBuildPipeline.dll",
+        "ref/net10.0/Unity.TextMeshPro.dll",
+        "ref/net10.0/Unity.Timeline.dll",
+        "ref/net10.0/UnityAsyncOperationsExtensions.dll",
+        "ref/net10.0/UnityProfilerWrapper.dll",
+        "ref/net10.0/Utf8StringInterpolation.dll",
+        "ref/net10.0/Utils.dll",
+        "ref/net10.0/Vuplex.WebView.dll",
+        "ref/net10.0/Vuplex.WebViewDemos.dll",
+        "ref/net10.0/ZLogger.dll",
+        "ref/net10.0/bsg.componentace.compression.libs.zlib.dll",
+        "ref/net10.0/bsg.console.core.dll",
+        "ref/net10.0/bsg.microsoft.extensions.objectpool.dll",
+        "ref/net10.0/bsg.system.buffers.dll",
+        "ref/net10.0/com.nvidia.reflex.Runtime.dll",
+        "ref/net10.0/com.rlabrecque.steamworks.net.dll",
+        "ref/net10.0/kcp.dll",
+        "ref/net10.0/uLipSync.Runtime.dll",
+        "ref/net10.0/websocket-sharp.dll",
+        "ref/net10.0/where-allocations.dll"
+      ]
+    },
+    "HarmonyX/2.16.1": {
+      "sha512": "jcak87u4IqYs4rLw/zwuXr6LsmGc/ekQdEGSG6avy3A1aEK66a50BshmizpjpkSNU3uZadMutmy6ePSG5hgmtw==",
+      "type": "package",
+      "path": "harmonyx/2.16.1",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "LICENSE",
+        "harmonyx.2.16.1.nupkg.sha512",
+        "harmonyx.nuspec",
+        "lib/net35/0Harmony.dll",
+        "lib/net35/0Harmony.pdb",
+        "lib/net35/0Harmony.xml",
+        "lib/net452/0Harmony.dll",
+        "lib/net452/0Harmony.pdb",
+        "lib/net452/0Harmony.xml",
+        "lib/netstandard2.0/0Harmony.dll",
+        "lib/netstandard2.0/0Harmony.pdb",
+        "lib/netstandard2.0/0Harmony.xml",
+        "logo_mini.png"
+      ]
+    },
+    "Iced/1.21.0": {
+      "sha512": "dv5+81Q1TBQvVMSOOOmRcjJmvWcX3BZPZsIq31+RLc5cNft0IHAyNlkdb7ZarOWG913PyBoFDsDXoCIlKmLclg==",
+      "type": "package",
+      "path": "iced/1.21.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "LICENSE.txt",
+        "iced.1.21.0.nupkg.sha512",
+        "iced.nuspec",
+        "lib/net45/Iced.dll",
+        "lib/net45/Iced.xml",
+        "lib/netstandard2.0/Iced.dll",
+        "lib/netstandard2.0/Iced.xml",
+        "lib/netstandard2.1/Iced.dll",
+        "lib/netstandard2.1/Iced.xml",
+        "logo.png"
+      ]
+    },
+    "Il2CppInterop.Common/1.6.26": {
+      "sha512": "47v9bEHv+FcWJs9/acK0/wiYSOQRhV9crdZpAOdsv70ZLXwG1PSHsJ25g+2IhlVJc68nbVjgIZdSb/Cx9C/C7A==",
+      "type": "package",
+      "path": "il2cppinterop.common/1.6.26",
+      "files": [
+        ".nupkg.metadata",
+        "README.md",
+        "il2cppinterop.common.1.6.26.nupkg.sha512",
+        "il2cppinterop.common.nuspec",
+        "lib/netstandard2.0/Il2CppInterop.Common.dll",
+        "lib/netstandard2.0/Il2CppInterop.Common.xml",
+        "logo_icon.png"
+      ]
+    },
+    "Il2CppInterop.Generator/1.6.26": {
+      "sha512": "FNIsT4YV6PgpvEri3ghxp39HNsnoiDT6AgP2V9g1LCvVZ9kXiRlg1myYcG3Lsr7BTvjCx6i1Ib0tqDr2VOaYgQ==",
+      "type": "package",
+      "path": "il2cppinterop.generator/1.6.26",
+      "files": [
+        ".nupkg.metadata",
+        "README.md",
+        "il2cppinterop.generator.1.6.26.nupkg.sha512",
+        "il2cppinterop.generator.nuspec",
+        "lib/net472/Il2CppInterop.Generator.dll",
+        "lib/net472/Il2CppInterop.Generator.xml",
+        "lib/netstandard2.1/Il2CppInterop.Generator.dll",
+        "lib/netstandard2.1/Il2CppInterop.Generator.xml",
+        "logo_icon.png"
+      ]
+    },
+    "Il2CppInterop.HarmonySupport/1.6.26": {
+      "sha512": "gTZAKkhNLdcJ9pKzbFQHqPjyuql35RYwtUx1fb/QoK93qA2NfU351X3YI7teZpOr/JVHa54LiHpMBfa3sRqnzQ==",
+      "type": "package",
+      "path": "il2cppinterop.harmonysupport/1.6.26",
+      "files": [
+        ".nupkg.metadata",
+        "README.md",
+        "il2cppinterop.harmonysupport.1.6.26.nupkg.sha512",
+        "il2cppinterop.harmonysupport.nuspec",
+        "lib/net10.0/Il2CppInterop.HarmonySupport.dll",
+        "lib/net10.0/Il2CppInterop.HarmonySupport.xml",
+        "logo_icon.png"
+      ]
+    },
+    "Il2CppInterop.Runtime/1.6.26": {
+      "sha512": "bDoqAezdhf1rD0LcfMqMJvow8jFKybWjruZFcjZsIzMogV3G7Ph1SPFPiXqlGvzwqj5Uj/YVzC2xldSobNfPPg==",
+      "type": "package",
+      "path": "il2cppinterop.runtime/1.6.26",
+      "files": [
+        ".nupkg.metadata",
+        "README.md",
+        "il2cppinterop.runtime.1.6.26.nupkg.sha512",
+        "il2cppinterop.runtime.nuspec",
+        "lib/net10.0/Il2CppInterop.Runtime.dll",
+        "lib/net10.0/Il2CppInterop.Runtime.xml",
+        "logo_icon.png"
+      ]
+    },
+    "IsExternalInit/1.0.3": {
+      "sha512": "jcdN7vpDwjnV7U9KGCv/oNIWHJ/RIbyrpVsLQL2qbj6Cbi5U3iafKsaMn1rP+qCbkLbkB0v6oAwbVEkqrUnlyg==",
+      "type": "package",
+      "path": "isexternalinit/1.0.3",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "build/IsExternalInit.props",
+        "content/net20/IsExternalInit/IsExternalInit.cs",
+        "content/net40/IsExternalInit/IsExternalInit.cs",
+        "content/net5.0/IsExternalInit/IsExternalInit.cs",
+        "content/netstandard1.0/IsExternalInit/IsExternalInit.cs",
+        "content/netstandard2.0/IsExternalInit/IsExternalInit.cs",
+        "contentFiles/cs/net20/IsExternalInit/IsExternalInit.cs",
+        "contentFiles/cs/net40/IsExternalInit/IsExternalInit.cs",
+        "contentFiles/cs/net5.0/IsExternalInit/IsExternalInit.cs",
+        "contentFiles/cs/netstandard1.0/IsExternalInit/IsExternalInit.cs",
+        "contentFiles/cs/netstandard2.0/IsExternalInit/IsExternalInit.cs",
+        "icon.png",
+        "isexternalinit.1.0.3.nupkg.sha512",
+        "isexternalinit.nuspec"
+      ]
+    },
+    "Microsoft.Extensions.DependencyInjection/10.0.16": {
+      "sha512": "lsWeN69Zagl5ohY+2dPJ+QgdAuDGwqPpYQmGgVKZ+o+FHrIB7YaUc9TpmnH+2HFJwtt0sZBTxPRRVr+z4HTbhQ==",
+      "type": "package",
+      "path": "microsoft.extensions.dependencyinjection/10.0.16",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Icon.png",
+        "PACKAGE.md",
+        "THIRD-PARTY-NOTICES.TXT",
+        "buildTransitive/net461/Microsoft.Extensions.DependencyInjection.targets",
+        "buildTransitive/net462/_._",
+        "buildTransitive/net8.0/_._",
+        "buildTransitive/netcoreapp2.0/Microsoft.Extensions.DependencyInjection.targets",
+        "lib/net10.0/Microsoft.Extensions.DependencyInjection.dll",
+        "lib/net10.0/Microsoft.Extensions.DependencyInjection.xml",
+        "lib/net462/Microsoft.Extensions.DependencyInjection.dll",
+        "lib/net462/Microsoft.Extensions.DependencyInjection.xml",
+        "lib/net8.0/Microsoft.Extensions.DependencyInjection.dll",
+        "lib/net8.0/Microsoft.Extensions.DependencyInjection.xml",
+        "lib/net9.0/Microsoft.Extensions.DependencyInjection.dll",
+        "lib/net9.0/Microsoft.Extensions.DependencyInjection.xml",
+        "lib/netstandard2.0/Microsoft.Extensions.DependencyInjection.dll",
+        "lib/netstandard2.0/Microsoft.Extensions.DependencyInjection.xml",
+        "lib/netstandard2.1/Microsoft.Extensions.DependencyInjection.dll",
+        "lib/netstandard2.1/Microsoft.Extensions.DependencyInjection.xml",
+        "microsoft.extensions.dependencyinjection.10.0.16.nupkg.sha512",
+        "microsoft.extensions.dependencyinjection.nuspec",
+        "useSharedDesignerContext.txt"
+      ]
+    },
+    "Microsoft.Extensions.DependencyInjection.Abstractions/10.0.16": {
+      "sha512": "kKh8j78Ec09QGH5Vp82pHxlPIa6U1svZPpGDdKSLK9/3sj02Ot93CDLGZQe8rX8T0ga8dGmD4cOJM302qwMzxw==",
+      "type": "package",
+      "path": "microsoft.extensions.dependencyinjection.abstractions/10.0.16",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Icon.png",
+        "PACKAGE.md",
+        "THIRD-PARTY-NOTICES.TXT",
+        "buildTransitive/net461/Microsoft.Extensions.DependencyInjection.Abstractions.targets",
+        "buildTransitive/net462/_._",
+        "buildTransitive/net8.0/_._",
+        "buildTransitive/netcoreapp2.0/Microsoft.Extensions.DependencyInjection.Abstractions.targets",
+        "lib/net10.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+        "lib/net10.0/Microsoft.Extensions.DependencyInjection.Abstractions.xml",
+        "lib/net462/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+        "lib/net462/Microsoft.Extensions.DependencyInjection.Abstractions.xml",
+        "lib/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+        "lib/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.xml",
+        "lib/net9.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+        "lib/net9.0/Microsoft.Extensions.DependencyInjection.Abstractions.xml",
+        "lib/netstandard2.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+        "lib/netstandard2.0/Microsoft.Extensions.DependencyInjection.Abstractions.xml",
+        "lib/netstandard2.1/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+        "lib/netstandard2.1/Microsoft.Extensions.DependencyInjection.Abstractions.xml",
+        "microsoft.extensions.dependencyinjection.abstractions.10.0.16.nupkg.sha512",
+        "microsoft.extensions.dependencyinjection.abstractions.nuspec",
+        "useSharedDesignerContext.txt"
+      ]
+    },
+    "Microsoft.Extensions.Logging/10.0.16": {
+      "sha512": "uMFk9H4DVkDNlZi8lbiNNOw6mir3fj26opNHe0xYU86pbw4LAtwuCYGqlQehgUtk6xDhNloOudhy0H2lxW4Vmg==",
+      "type": "package",
+      "path": "microsoft.extensions.logging/10.0.16",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Icon.png",
+        "PACKAGE.md",
+        "THIRD-PARTY-NOTICES.TXT",
+        "buildTransitive/net461/Microsoft.Extensions.Logging.targets",
+        "buildTransitive/net462/_._",
+        "buildTransitive/net8.0/_._",
+        "buildTransitive/netcoreapp2.0/Microsoft.Extensions.Logging.targets",
+        "lib/net10.0/Microsoft.Extensions.Logging.dll",
+        "lib/net10.0/Microsoft.Extensions.Logging.xml",
+        "lib/net462/Microsoft.Extensions.Logging.dll",
+        "lib/net462/Microsoft.Extensions.Logging.xml",
+        "lib/net8.0/Microsoft.Extensions.Logging.dll",
+        "lib/net8.0/Microsoft.Extensions.Logging.xml",
+        "lib/net9.0/Microsoft.Extensions.Logging.dll",
+        "lib/net9.0/Microsoft.Extensions.Logging.xml",
+        "lib/netstandard2.0/Microsoft.Extensions.Logging.dll",
+        "lib/netstandard2.0/Microsoft.Extensions.Logging.xml",
+        "lib/netstandard2.1/Microsoft.Extensions.Logging.dll",
+        "lib/netstandard2.1/Microsoft.Extensions.Logging.xml",
+        "microsoft.extensions.logging.10.0.16.nupkg.sha512",
+        "microsoft.extensions.logging.nuspec",
+        "useSharedDesignerContext.txt"
+      ]
+    },
+    "Microsoft.Extensions.Logging.Abstractions/10.0.16": {
+      "sha512": "DBqfxE5p/mFWbrJECJHtSUL5PYVjcdFabCdhiolUiMAUNGAI56m2yxKKcpXvWczgNk0YECquO9lC5kh1T9nzig==",
+      "type": "package",
+      "path": "microsoft.extensions.logging.abstractions/10.0.16",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Icon.png",
+        "PACKAGE.md",
+        "THIRD-PARTY-NOTICES.TXT",
+        "analyzers/dotnet/roslyn3.11/cs/Microsoft.Extensions.Logging.Generators.dll",
+        "analyzers/dotnet/roslyn3.11/cs/cs/Microsoft.Extensions.Logging.Generators.resources.dll",
+        "analyzers/dotnet/roslyn3.11/cs/de/Microsoft.Extensions.Logging.Generators.resources.dll",
+        "analyzers/dotnet/roslyn3.11/cs/es/Microsoft.Extensions.Logging.Generators.resources.dll",
+        "analyzers/dotnet/roslyn3.11/cs/fr/Microsoft.Extensions.Logging.Generators.resources.dll",
+        "analyzers/dotnet/roslyn3.11/cs/it/Microsoft.Extensions.Logging.Generators.resources.dll",
+        "analyzers/dotnet/roslyn3.11/cs/ja/Microsoft.Extensions.Logging.Generators.resources.dll",
+        "analyzers/dotnet/roslyn3.11/cs/ko/Microsoft.Extensions.Logging.Generators.resources.dll",
+        "analyzers/dotnet/roslyn3.11/cs/pl/Microsoft.Extensions.Logging.Generators.resources.dll",
+        "analyzers/dotnet/roslyn3.11/cs/pt-BR/Microsoft.Extensions.Logging.Generators.resources.dll",
+        "analyzers/dotnet/roslyn3.11/cs/ru/Microsoft.Extensions.Logging.Generators.resources.dll",
+        "analyzers/dotnet/roslyn3.11/cs/tr/Microsoft.Extensions.Logging.Generators.resources.dll",
+        "analyzers/dotnet/roslyn3.11/cs/zh-Hans/Microsoft.Extensions.Logging.Generators.resources.dll",
+        "analyzers/dotnet/roslyn3.11/cs/zh-Hant/Microsoft.Extensions.Logging.Generators.resources.dll",
+        "analyzers/dotnet/roslyn4.0/cs/Microsoft.Extensions.Logging.Generators.dll",
+        "analyzers/dotnet/roslyn4.0/cs/cs/Microsoft.Extensions.Logging.Generators.resources.dll",
+        "analyzers/dotnet/roslyn4.0/cs/de/Microsoft.Extensions.Logging.Generators.resources.dll",
+        "analyzers/dotnet/roslyn4.0/cs/es/Microsoft.Extensions.Logging.Generators.resources.dll",
+        "analyzers/dotnet/roslyn4.0/cs/fr/Microsoft.Extensions.Logging.Generators.resources.dll",
+        "analyzers/dotnet/roslyn4.0/cs/it/Microsoft.Extensions.Logging.Generators.resources.dll",
+        "analyzers/dotnet/roslyn4.0/cs/ja/Microsoft.Extensions.Logging.Generators.resources.dll",
+        "analyzers/dotnet/roslyn4.0/cs/ko/Microsoft.Extensions.Logging.Generators.resources.dll",
+        "analyzers/dotnet/roslyn4.0/cs/pl/Microsoft.Extensions.Logging.Generators.resources.dll",
+        "analyzers/dotnet/roslyn4.0/cs/pt-BR/Microsoft.Extensions.Logging.Generators.resources.dll",
+        "analyzers/dotnet/roslyn4.0/cs/ru/Microsoft.Extensions.Logging.Generators.resources.dll",
+        "analyzers/dotnet/roslyn4.0/cs/tr/Microsoft.Extensions.Logging.Generators.resources.dll",
+        "analyzers/dotnet/roslyn4.0/cs/zh-Hans/Microsoft.Extensions.Logging.Generators.resources.dll",
+        "analyzers/dotnet/roslyn4.0/cs/zh-Hant/Microsoft.Extensions.Logging.Generators.resources.dll",
+        "analyzers/dotnet/roslyn4.4/cs/Microsoft.Extensions.Logging.Generators.dll",
+        "analyzers/dotnet/roslyn4.4/cs/cs/Microsoft.Extensions.Logging.Generators.resources.dll",
+        "analyzers/dotnet/roslyn4.4/cs/de/Microsoft.Extensions.Logging.Generators.resources.dll",
+        "analyzers/dotnet/roslyn4.4/cs/es/Microsoft.Extensions.Logging.Generators.resources.dll",
+        "analyzers/dotnet/roslyn4.4/cs/fr/Microsoft.Extensions.Logging.Generators.resources.dll",
+        "analyzers/dotnet/roslyn4.4/cs/it/Microsoft.Extensions.Logging.Generators.resources.dll",
+        "analyzers/dotnet/roslyn4.4/cs/ja/Microsoft.Extensions.Logging.Generators.resources.dll",
+        "analyzers/dotnet/roslyn4.4/cs/ko/Microsoft.Extensions.Logging.Generators.resources.dll",
+        "analyzers/dotnet/roslyn4.4/cs/pl/Microsoft.Extensions.Logging.Generators.resources.dll",
+        "analyzers/dotnet/roslyn4.4/cs/pt-BR/Microsoft.Extensions.Logging.Generators.resources.dll",
+        "analyzers/dotnet/roslyn4.4/cs/ru/Microsoft.Extensions.Logging.Generators.resources.dll",
+        "analyzers/dotnet/roslyn4.4/cs/tr/Microsoft.Extensions.Logging.Generators.resources.dll",
+        "analyzers/dotnet/roslyn4.4/cs/zh-Hans/Microsoft.Extensions.Logging.Generators.resources.dll",
+        "analyzers/dotnet/roslyn4.4/cs/zh-Hant/Microsoft.Extensions.Logging.Generators.resources.dll",
+        "buildTransitive/net461/Microsoft.Extensions.Logging.Abstractions.targets",
+        "buildTransitive/net462/Microsoft.Extensions.Logging.Abstractions.targets",
+        "buildTransitive/net8.0/Microsoft.Extensions.Logging.Abstractions.targets",
+        "buildTransitive/netcoreapp2.0/Microsoft.Extensions.Logging.Abstractions.targets",
+        "buildTransitive/netstandard2.0/Microsoft.Extensions.Logging.Abstractions.targets",
+        "lib/net10.0/Microsoft.Extensions.Logging.Abstractions.dll",
+        "lib/net10.0/Microsoft.Extensions.Logging.Abstractions.xml",
+        "lib/net462/Microsoft.Extensions.Logging.Abstractions.dll",
+        "lib/net462/Microsoft.Extensions.Logging.Abstractions.xml",
+        "lib/net8.0/Microsoft.Extensions.Logging.Abstractions.dll",
+        "lib/net8.0/Microsoft.Extensions.Logging.Abstractions.xml",
+        "lib/net9.0/Microsoft.Extensions.Logging.Abstractions.dll",
+        "lib/net9.0/Microsoft.Extensions.Logging.Abstractions.xml",
+        "lib/netstandard2.0/Microsoft.Extensions.Logging.Abstractions.dll",
+        "lib/netstandard2.0/Microsoft.Extensions.Logging.Abstractions.xml",
+        "microsoft.extensions.logging.abstractions.10.0.16.nupkg.sha512",
+        "microsoft.extensions.logging.abstractions.nuspec",
+        "useSharedDesignerContext.txt"
+      ]
+    },
+    "Microsoft.Extensions.Options/10.0.16": {
+      "sha512": "PIYQLRwj8UAXFl+Lzzt5XxqEsUvVoNcreVg4n42k9bcSdsxISgg/9uER+2d0vRvDc/fHVes4BOjP3NUT4KDWdg==",
+      "type": "package",
+      "path": "microsoft.extensions.options/10.0.16",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Icon.png",
+        "PACKAGE.md",
+        "THIRD-PARTY-NOTICES.TXT",
+        "analyzers/dotnet/roslyn4.4/cs/Microsoft.Extensions.Options.SourceGeneration.dll",
+        "analyzers/dotnet/roslyn4.4/cs/cs/Microsoft.Extensions.Options.SourceGeneration.resources.dll",
+        "analyzers/dotnet/roslyn4.4/cs/de/Microsoft.Extensions.Options.SourceGeneration.resources.dll",
+        "analyzers/dotnet/roslyn4.4/cs/es/Microsoft.Extensions.Options.SourceGeneration.resources.dll",
+        "analyzers/dotnet/roslyn4.4/cs/fr/Microsoft.Extensions.Options.SourceGeneration.resources.dll",
+        "analyzers/dotnet/roslyn4.4/cs/it/Microsoft.Extensions.Options.SourceGeneration.resources.dll",
+        "analyzers/dotnet/roslyn4.4/cs/ja/Microsoft.Extensions.Options.SourceGeneration.resources.dll",
+        "analyzers/dotnet/roslyn4.4/cs/ko/Microsoft.Extensions.Options.SourceGeneration.resources.dll",
+        "analyzers/dotnet/roslyn4.4/cs/pl/Microsoft.Extensions.Options.SourceGeneration.resources.dll",
+        "analyzers/dotnet/roslyn4.4/cs/pt-BR/Microsoft.Extensions.Options.SourceGeneration.resources.dll",
+        "analyzers/dotnet/roslyn4.4/cs/ru/Microsoft.Extensions.Options.SourceGeneration.resources.dll",
+        "analyzers/dotnet/roslyn4.4/cs/tr/Microsoft.Extensions.Options.SourceGeneration.resources.dll",
+        "analyzers/dotnet/roslyn4.4/cs/zh-Hans/Microsoft.Extensions.Options.SourceGeneration.resources.dll",
+        "analyzers/dotnet/roslyn4.4/cs/zh-Hant/Microsoft.Extensions.Options.SourceGeneration.resources.dll",
+        "buildTransitive/net461/Microsoft.Extensions.Options.targets",
+        "buildTransitive/net462/Microsoft.Extensions.Options.targets",
+        "buildTransitive/net8.0/Microsoft.Extensions.Options.targets",
+        "buildTransitive/netcoreapp2.0/Microsoft.Extensions.Options.targets",
+        "buildTransitive/netstandard2.0/Microsoft.Extensions.Options.targets",
+        "lib/net10.0/Microsoft.Extensions.Options.dll",
+        "lib/net10.0/Microsoft.Extensions.Options.xml",
+        "lib/net462/Microsoft.Extensions.Options.dll",
+        "lib/net462/Microsoft.Extensions.Options.xml",
+        "lib/net8.0/Microsoft.Extensions.Options.dll",
+        "lib/net8.0/Microsoft.Extensions.Options.xml",
+        "lib/net9.0/Microsoft.Extensions.Options.dll",
+        "lib/net9.0/Microsoft.Extensions.Options.xml",
+        "lib/netstandard2.0/Microsoft.Extensions.Options.dll",
+        "lib/netstandard2.0/Microsoft.Extensions.Options.xml",
+        "lib/netstandard2.1/Microsoft.Extensions.Options.dll",
+        "lib/netstandard2.1/Microsoft.Extensions.Options.xml",
+        "microsoft.extensions.options.10.0.16.nupkg.sha512",
+        "microsoft.extensions.options.nuspec",
+        "useSharedDesignerContext.txt"
+      ]
+    },
+    "Microsoft.Extensions.Primitives/10.0.16": {
+      "sha512": "AsbSnJ2d+0jNwsFl5ifd1L69l0NHk7vyT7cE1nANIblfny2+RRftIoCGEQ7ZmPchgVWKgNbzPa1nPGXO5/AYGA==",
+      "type": "package",
+      "path": "microsoft.extensions.primitives/10.0.16",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Icon.png",
+        "PACKAGE.md",
+        "THIRD-PARTY-NOTICES.TXT",
+        "buildTransitive/net461/Microsoft.Extensions.Primitives.targets",
+        "buildTransitive/net462/_._",
+        "buildTransitive/net8.0/_._",
+        "buildTransitive/netcoreapp2.0/Microsoft.Extensions.Primitives.targets",
+        "lib/net10.0/Microsoft.Extensions.Primitives.dll",
+        "lib/net10.0/Microsoft.Extensions.Primitives.xml",
+        "lib/net462/Microsoft.Extensions.Primitives.dll",
+        "lib/net462/Microsoft.Extensions.Primitives.xml",
+        "lib/net8.0/Microsoft.Extensions.Primitives.dll",
+        "lib/net8.0/Microsoft.Extensions.Primitives.xml",
+        "lib/net9.0/Microsoft.Extensions.Primitives.dll",
+        "lib/net9.0/Microsoft.Extensions.Primitives.xml",
+        "lib/netstandard2.0/Microsoft.Extensions.Primitives.dll",
+        "lib/netstandard2.0/Microsoft.Extensions.Primitives.xml",
+        "microsoft.extensions.primitives.10.0.16.nupkg.sha512",
+        "microsoft.extensions.primitives.nuspec",
+        "useSharedDesignerContext.txt"
+      ]
+    },
+    "Mono.Cecil/0.11.6": {
+      "sha512": "f33RkDtZO8VlGXCtmQIviOtxgnUdym9xx/b1p9h91CRGOsJFxCFOFK1FDbVt1OCf1aWwYejUFa2MOQyFWTFjbA==",
+      "type": "package",
+      "path": "mono.cecil/0.11.6",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "lib/net40/Mono.Cecil.Mdb.dll",
+        "lib/net40/Mono.Cecil.Mdb.pdb",
+        "lib/net40/Mono.Cecil.Pdb.dll",
+        "lib/net40/Mono.Cecil.Pdb.pdb",
+        "lib/net40/Mono.Cecil.Rocks.dll",
+        "lib/net40/Mono.Cecil.Rocks.pdb",
+        "lib/net40/Mono.Cecil.dll",
+        "lib/net40/Mono.Cecil.pdb",
+        "lib/netstandard2.0/Mono.Cecil.Mdb.dll",
+        "lib/netstandard2.0/Mono.Cecil.Mdb.pdb",
+        "lib/netstandard2.0/Mono.Cecil.Pdb.dll",
+        "lib/netstandard2.0/Mono.Cecil.Pdb.pdb",
+        "lib/netstandard2.0/Mono.Cecil.Rocks.dll",
+        "lib/netstandard2.0/Mono.Cecil.Rocks.pdb",
+        "lib/netstandard2.0/Mono.Cecil.dll",
+        "lib/netstandard2.0/Mono.Cecil.pdb",
+        "mono.cecil.0.11.6.nupkg.sha512",
+        "mono.cecil.nuspec"
+      ]
+    },
+    "MonoMod.Backports/1.1.2": {
+      "sha512": "baYlNy8n8kmaNhNvqmZ/dIPOeO1r9//dG1i2WbunMWtWZ2EKtIgmXaS+ZzphzTsikkGnoD4Jwr5g0TVdpDjgpw==",
+      "type": "package",
+      "path": "monomod.backports/1.1.2",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "icon.png",
+        "lib/net35/MonoMod.Backports.dll",
+        "lib/net35/MonoMod.Backports.pdb",
+        "lib/net35/MonoMod.Backports.xml",
+        "lib/net452/MonoMod.Backports.dll",
+        "lib/net452/MonoMod.Backports.pdb",
+        "lib/net452/MonoMod.Backports.xml",
+        "lib/net5.0/MonoMod.Backports.dll",
+        "lib/net5.0/MonoMod.Backports.pdb",
+        "lib/net5.0/MonoMod.Backports.xml",
+        "lib/net6.0/MonoMod.Backports.dll",
+        "lib/net6.0/MonoMod.Backports.pdb",
+        "lib/net6.0/MonoMod.Backports.xml",
+        "lib/net7.0/MonoMod.Backports.dll",
+        "lib/net7.0/MonoMod.Backports.pdb",
+        "lib/net7.0/MonoMod.Backports.xml",
+        "lib/net8.0/MonoMod.Backports.dll",
+        "lib/net8.0/MonoMod.Backports.pdb",
+        "lib/net8.0/MonoMod.Backports.xml",
+        "lib/netcoreapp2.1/MonoMod.Backports.dll",
+        "lib/netcoreapp2.1/MonoMod.Backports.pdb",
+        "lib/netcoreapp2.1/MonoMod.Backports.xml",
+        "lib/netcoreapp3.0/MonoMod.Backports.dll",
+        "lib/netcoreapp3.0/MonoMod.Backports.pdb",
+        "lib/netcoreapp3.0/MonoMod.Backports.xml",
+        "lib/netcoreapp3.1/MonoMod.Backports.dll",
+        "lib/netcoreapp3.1/MonoMod.Backports.pdb",
+        "lib/netcoreapp3.1/MonoMod.Backports.xml",
+        "lib/netstandard2.0/MonoMod.Backports.dll",
+        "lib/netstandard2.0/MonoMod.Backports.pdb",
+        "lib/netstandard2.0/MonoMod.Backports.xml",
+        "lib/netstandard2.1/MonoMod.Backports.dll",
+        "lib/netstandard2.1/MonoMod.Backports.pdb",
+        "lib/netstandard2.1/MonoMod.Backports.xml",
+        "monomod.backports.1.1.2.nupkg.sha512",
+        "monomod.backports.nuspec"
+      ]
+    },
+    "MonoMod.Core/1.3.6": {
+      "sha512": "GD28eU8S3KVGCpeaLzQbtAswsJSdiUO3DzUU4vZqhPgYNt51PTmFwP6lmnu7FxJkPWSHZBs5aEl6v0wt64Xqlw==",
+      "type": "package",
+      "path": "monomod.core/1.3.6",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "LICENSE.txt",
+        "README.md",
+        "buildTransitive/MonoMod.CheckTargetRuntime.targets",
+        "buildTransitive/MonoMod.Core.targets",
+        "icon.png",
+        "lib/net10.0/MonoMod.Core.dll",
+        "lib/net10.0/MonoMod.Core.pdb",
+        "lib/net10.0/MonoMod.Core.xml",
+        "lib/net10.0/MonoMod.Iced.dll",
+        "lib/net10.0/MonoMod.Iced.pdb",
+        "lib/net10.0/MonoMod.Iced.xml",
+        "lib/net35/MonoMod.Core.dll",
+        "lib/net35/MonoMod.Core.pdb",
+        "lib/net35/MonoMod.Core.xml",
+        "lib/net35/MonoMod.Iced.dll",
+        "lib/net35/MonoMod.Iced.pdb",
+        "lib/net35/MonoMod.Iced.xml",
+        "lib/net452/MonoMod.Core.dll",
+        "lib/net452/MonoMod.Core.pdb",
+        "lib/net452/MonoMod.Core.xml",
+        "lib/net452/MonoMod.Iced.dll",
+        "lib/net452/MonoMod.Iced.pdb",
+        "lib/net452/MonoMod.Iced.xml",
+        "lib/net5.0/MonoMod.Core.dll",
+        "lib/net5.0/MonoMod.Core.pdb",
+        "lib/net5.0/MonoMod.Core.xml",
+        "lib/net5.0/MonoMod.Iced.dll",
+        "lib/net5.0/MonoMod.Iced.pdb",
+        "lib/net5.0/MonoMod.Iced.xml",
+        "lib/net6.0/MonoMod.Core.dll",
+        "lib/net6.0/MonoMod.Core.pdb",
+        "lib/net6.0/MonoMod.Core.xml",
+        "lib/net6.0/MonoMod.Iced.dll",
+        "lib/net6.0/MonoMod.Iced.pdb",
+        "lib/net6.0/MonoMod.Iced.xml",
+        "lib/net7.0/MonoMod.Core.dll",
+        "lib/net7.0/MonoMod.Core.pdb",
+        "lib/net7.0/MonoMod.Core.xml",
+        "lib/net7.0/MonoMod.Iced.dll",
+        "lib/net7.0/MonoMod.Iced.pdb",
+        "lib/net7.0/MonoMod.Iced.xml",
+        "lib/net8.0/MonoMod.Core.dll",
+        "lib/net8.0/MonoMod.Core.pdb",
+        "lib/net8.0/MonoMod.Core.xml",
+        "lib/net8.0/MonoMod.Iced.dll",
+        "lib/net8.0/MonoMod.Iced.pdb",
+        "lib/net8.0/MonoMod.Iced.xml",
+        "lib/net9.0/MonoMod.Core.dll",
+        "lib/net9.0/MonoMod.Core.pdb",
+        "lib/net9.0/MonoMod.Core.xml",
+        "lib/net9.0/MonoMod.Iced.dll",
+        "lib/net9.0/MonoMod.Iced.pdb",
+        "lib/net9.0/MonoMod.Iced.xml",
+        "lib/netstandard2.0/MonoMod.Core.dll",
+        "lib/netstandard2.0/MonoMod.Core.pdb",
+        "lib/netstandard2.0/MonoMod.Core.xml",
+        "lib/netstandard2.0/MonoMod.Iced.dll",
+        "lib/netstandard2.0/MonoMod.Iced.pdb",
+        "lib/netstandard2.0/MonoMod.Iced.xml",
+        "lib/netstandard2.1/MonoMod.Core.dll",
+        "lib/netstandard2.1/MonoMod.Core.pdb",
+        "lib/netstandard2.1/MonoMod.Core.xml",
+        "lib/netstandard2.1/MonoMod.Iced.dll",
+        "lib/netstandard2.1/MonoMod.Iced.pdb",
+        "lib/netstandard2.1/MonoMod.Iced.xml",
+        "logo.png",
+        "monomod.core.1.3.6.nupkg.sha512",
+        "monomod.core.nuspec"
+      ]
+    },
+    "MonoMod.ILHelpers/1.1.0": {
+      "sha512": "L2FWjhTrv7tcIxshfZ+M3OcaNr4cNw0IwiVZEgwqRnZ5QAN3+RrNJ8ZwCzwXUWyPDqooJxMcjjg8PsSYUiNBjQ==",
+      "type": "package",
+      "path": "monomod.ilhelpers/1.1.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "icon.png",
+        "lib/net35/MonoMod.ILHelpers.dll",
+        "lib/net35/MonoMod.ILHelpers.pdb",
+        "lib/net452/MonoMod.ILHelpers.dll",
+        "lib/net452/MonoMod.ILHelpers.pdb",
+        "lib/net5.0/MonoMod.ILHelpers.dll",
+        "lib/net5.0/MonoMod.ILHelpers.pdb",
+        "lib/net6.0/MonoMod.ILHelpers.dll",
+        "lib/net6.0/MonoMod.ILHelpers.pdb",
+        "lib/net7.0/MonoMod.ILHelpers.dll",
+        "lib/net7.0/MonoMod.ILHelpers.pdb",
+        "lib/net8.0/MonoMod.ILHelpers.dll",
+        "lib/net8.0/MonoMod.ILHelpers.pdb",
+        "lib/netcoreapp2.1/MonoMod.ILHelpers.dll",
+        "lib/netcoreapp2.1/MonoMod.ILHelpers.pdb",
+        "lib/netcoreapp3.0/MonoMod.ILHelpers.dll",
+        "lib/netcoreapp3.0/MonoMod.ILHelpers.pdb",
+        "lib/netcoreapp3.1/MonoMod.ILHelpers.dll",
+        "lib/netcoreapp3.1/MonoMod.ILHelpers.pdb",
+        "lib/netstandard2.0/MonoMod.ILHelpers.dll",
+        "lib/netstandard2.0/MonoMod.ILHelpers.pdb",
+        "lib/netstandard2.1/MonoMod.ILHelpers.dll",
+        "lib/netstandard2.1/MonoMod.ILHelpers.pdb",
+        "monomod.ilhelpers.1.1.0.nupkg.sha512",
+        "monomod.ilhelpers.nuspec"
+      ]
+    },
+    "MonoMod.RuntimeDetour/25.3.6": {
+      "sha512": "2var7nTk7TFIxOIyH1xyRLE0n6xVjmzRRIhsaL3iila6autQPeEeXqBT9mEqwjWTVMoWpNmXiOEB1a0t2sMujw==",
+      "type": "package",
+      "path": "monomod.runtimedetour/25.3.6",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "buildTransitive/MonoMod.CheckTargetRuntime.targets",
+        "buildTransitive/MonoMod.RuntimeDetour.targets",
+        "icon.png",
+        "lib/net10.0/MonoMod.RuntimeDetour.dll",
+        "lib/net10.0/MonoMod.RuntimeDetour.pdb",
+        "lib/net10.0/MonoMod.RuntimeDetour.xml",
+        "lib/net35/MonoMod.RuntimeDetour.dll",
+        "lib/net35/MonoMod.RuntimeDetour.pdb",
+        "lib/net35/MonoMod.RuntimeDetour.xml",
+        "lib/net452/MonoMod.RuntimeDetour.dll",
+        "lib/net452/MonoMod.RuntimeDetour.pdb",
+        "lib/net452/MonoMod.RuntimeDetour.xml",
+        "lib/net5.0/MonoMod.RuntimeDetour.dll",
+        "lib/net5.0/MonoMod.RuntimeDetour.pdb",
+        "lib/net5.0/MonoMod.RuntimeDetour.xml",
+        "lib/net6.0/MonoMod.RuntimeDetour.dll",
+        "lib/net6.0/MonoMod.RuntimeDetour.pdb",
+        "lib/net6.0/MonoMod.RuntimeDetour.xml",
+        "lib/net7.0/MonoMod.RuntimeDetour.dll",
+        "lib/net7.0/MonoMod.RuntimeDetour.pdb",
+        "lib/net7.0/MonoMod.RuntimeDetour.xml",
+        "lib/net8.0/MonoMod.RuntimeDetour.dll",
+        "lib/net8.0/MonoMod.RuntimeDetour.pdb",
+        "lib/net8.0/MonoMod.RuntimeDetour.xml",
+        "lib/net9.0/MonoMod.RuntimeDetour.dll",
+        "lib/net9.0/MonoMod.RuntimeDetour.pdb",
+        "lib/net9.0/MonoMod.RuntimeDetour.xml",
+        "lib/netstandard2.0/MonoMod.RuntimeDetour.dll",
+        "lib/netstandard2.0/MonoMod.RuntimeDetour.pdb",
+        "lib/netstandard2.0/MonoMod.RuntimeDetour.xml",
+        "lib/netstandard2.1/MonoMod.RuntimeDetour.dll",
+        "lib/netstandard2.1/MonoMod.RuntimeDetour.pdb",
+        "lib/netstandard2.1/MonoMod.RuntimeDetour.xml",
+        "monomod.runtimedetour.25.3.6.nupkg.sha512",
+        "monomod.runtimedetour.nuspec"
+      ]
+    },
+    "MonoMod.Utils/25.0.14": {
+      "sha512": "o481/gh7MJkKHZIYrqBwPfPhDF1WevuH3xPnuFa2SCDKkPdl0InnJmxnwIvRCQj+plhnsy1EUNYQ/zaEZflZnQ==",
+      "type": "package",
+      "path": "monomod.utils/25.0.14",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "icon.png",
+        "lib/net10.0/MonoMod.Utils.dll",
+        "lib/net10.0/MonoMod.Utils.pdb",
+        "lib/net10.0/MonoMod.Utils.xml",
+        "lib/net35/MonoMod.Utils.dll",
+        "lib/net35/MonoMod.Utils.pdb",
+        "lib/net35/MonoMod.Utils.xml",
+        "lib/net452/MonoMod.Utils.dll",
+        "lib/net452/MonoMod.Utils.pdb",
+        "lib/net452/MonoMod.Utils.xml",
+        "lib/net5.0/MonoMod.Utils.dll",
+        "lib/net5.0/MonoMod.Utils.pdb",
+        "lib/net5.0/MonoMod.Utils.xml",
+        "lib/net6.0/MonoMod.Utils.dll",
+        "lib/net6.0/MonoMod.Utils.pdb",
+        "lib/net6.0/MonoMod.Utils.xml",
+        "lib/net7.0/MonoMod.Utils.dll",
+        "lib/net7.0/MonoMod.Utils.pdb",
+        "lib/net7.0/MonoMod.Utils.xml",
+        "lib/net8.0/MonoMod.Utils.dll",
+        "lib/net8.0/MonoMod.Utils.pdb",
+        "lib/net8.0/MonoMod.Utils.xml",
+        "lib/net9.0/MonoMod.Utils.dll",
+        "lib/net9.0/MonoMod.Utils.pdb",
+        "lib/net9.0/MonoMod.Utils.xml",
+        "lib/netstandard2.0/MonoMod.Utils.dll",
+        "lib/netstandard2.0/MonoMod.Utils.pdb",
+        "lib/netstandard2.0/MonoMod.Utils.xml",
+        "lib/netstandard2.1/MonoMod.Utils.dll",
+        "lib/netstandard2.1/MonoMod.Utils.pdb",
+        "lib/netstandard2.1/MonoMod.Utils.xml",
+        "monomod.utils.25.0.14.nupkg.sha512",
+        "monomod.utils.nuspec"
+      ]
+    },
+    "SemanticVersioning/2.0.2": {
+      "sha512": "4EQgYdNZ92SyaO7YFk6olVnebF5V+jrHyMUjvPq89tLeMo8NSfgDF+6Zwq/lgh9j/0yfQp9Lkm0ZA0rUATCZFA==",
+      "type": "package",
+      "path": "semanticversioning/2.0.2",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "lib/net35/SemanticVersioning.dll",
+        "lib/net45/SemanticVersioning.dll",
+        "lib/netstandard1.1/SemanticVersioning.dll",
+        "lib/netstandard2.0/SemanticVersioning.dll",
+        "semanticversioning.2.0.2.nupkg.sha512",
+        "semanticversioning.nuspec"
+      ]
+    },
+    "SPTushonka.Analyzers.IL2CPP/1.3.5.1-48982.8": {
+      "sha512": "29RUhSpVb03PjPwVTVz6OXGvTkKcbacy3bqt+XsVLVskZhlUCn6yYNqrlCGd7GsdyHw7p64hGBk4e9vt/NHyIw==",
+      "type": "package",
+      "path": "sptushonka.analyzers.il2cpp/1.3.5.1-48982.8",
+      "files": [
+        ".nupkg.metadata",
+        "README.md",
+        "analyzers/dotnet/cs/SPTushonka.Analyzers.IL2CPP.CodeFixes.dll",
+        "analyzers/dotnet/cs/SPTushonka.Analyzers.IL2CPP.dll",
+        "sptushonka.analyzers.il2cpp.1.3.5.1-48982.8.nupkg.sha512",
+        "sptushonka.analyzers.il2cpp.nuspec"
+      ]
+    },
+    "SPTushonka.Modules/5.0.0": {
+      "sha512": "jcG8evWpS3lzAKQaxfwNINS2BN5gurfUicMLu2fJ4gX/yKhcv/2YSnBrPyjdfGUKB7XnYMZjpJLLPHkrk+zPMQ==",
+      "type": "package",
+      "path": "sptushonka.modules/5.0.0",
+      "files": [
+        ".nupkg.metadata",
+        "LICENSE.md",
+        "lib/net10.0/SPTushonka.Common.dll",
+        "lib/net10.0/SPTushonka.Core.dll",
+        "lib/net10.0/SPTushonka.Custom.dll",
+        "lib/net10.0/SPTushonka.Debugging.dll",
+        "lib/net10.0/SPTushonka.Reflection.dll",
+        "lib/net10.0/SPTushonka.SinglePlayer.dll",
+        "lib/net10.0/sptushonka-prepatch.dll",
+        "sptushonka.modules.5.0.0.nupkg.sha512",
+        "sptushonka.modules.nuspec"
+      ]
+    },
+    "UnityEngine.Modules.IL2CPP/6000.5.48982.5": {
+      "sha512": "QivI/gj3QDmtFR/Bk92ybyvVxKUF1+teslUSVU9HYqIEsDOs00SgDSWbsb5nLwbCyycuzD7iGjzMTYGSrDtI5Q==",
+      "type": "package",
+      "path": "unityengine.modules.il2cpp/6000.5.48982.5",
+      "files": [
+        ".nupkg.metadata",
+        "ref/net10.0/Il2CppMono.Security.dll",
+        "ref/net10.0/Il2CppSystem.Configuration.dll",
+        "ref/net10.0/Il2CppSystem.Core.dll",
+        "ref/net10.0/Il2CppSystem.Runtime.CompilerServices.Unsafe.dll",
+        "ref/net10.0/Il2CppSystem.Xml.dll",
+        "ref/net10.0/Il2CppSystem.dll",
+        "ref/net10.0/Il2Cppmscorlib.dll",
+        "ref/net10.0/Unity.Scripting.dll",
+        "ref/net10.0/UnityEngine.AIModule.dll",
+        "ref/net10.0/UnityEngine.AccessibilityModule.dll",
+        "ref/net10.0/UnityEngine.AdaptivePerformanceModule.dll",
+        "ref/net10.0/UnityEngine.AndroidJNIModule.dll",
+        "ref/net10.0/UnityEngine.AnimationModule.dll",
+        "ref/net10.0/UnityEngine.AssetBundleModule.dll",
+        "ref/net10.0/UnityEngine.AudioModule.dll",
+        "ref/net10.0/UnityEngine.ClothModule.dll",
+        "ref/net10.0/UnityEngine.ClusterInputModule.dll",
+        "ref/net10.0/UnityEngine.ClusterRendererModule.dll",
+        "ref/net10.0/UnityEngine.ContentLoadModule.dll",
+        "ref/net10.0/UnityEngine.CoreModule.dll",
+        "ref/net10.0/UnityEngine.CrashReportingModule.dll",
+        "ref/net10.0/UnityEngine.DSPGraphModule.dll",
+        "ref/net10.0/UnityEngine.DirectorModule.dll",
+        "ref/net10.0/UnityEngine.GIModule.dll",
+        "ref/net10.0/UnityEngine.GameCenterModule.dll",
+        "ref/net10.0/UnityEngine.GraphicsStateCollectionSerializerModule.dll",
+        "ref/net10.0/UnityEngine.GridModule.dll",
+        "ref/net10.0/UnityEngine.HierarchyCoreModule.dll",
+        "ref/net10.0/UnityEngine.HierarchyModule.dll",
+        "ref/net10.0/UnityEngine.HotReloadModule.dll",
+        "ref/net10.0/UnityEngine.IMGUIModule.dll",
+        "ref/net10.0/UnityEngine.IdentifiersModule.dll",
+        "ref/net10.0/UnityEngine.ImageConversionModule.dll",
+        "ref/net10.0/UnityEngine.InputForUIModule.dll",
+        "ref/net10.0/UnityEngine.InputLegacyModule.dll",
+        "ref/net10.0/UnityEngine.InputModule.dll",
+        "ref/net10.0/UnityEngine.JSONSerializeModule.dll",
+        "ref/net10.0/UnityEngine.LocalizationModule.dll",
+        "ref/net10.0/UnityEngine.MarshallingModule.dll",
+        "ref/net10.0/UnityEngine.MathematicsModule.dll",
+        "ref/net10.0/UnityEngine.MultiplayerModule.dll",
+        "ref/net10.0/UnityEngine.ParticleSystemModule.dll",
+        "ref/net10.0/UnityEngine.PerformanceReportingModule.dll",
+        "ref/net10.0/UnityEngine.Physics2DModule.dll",
+        "ref/net10.0/UnityEngine.PhysicsBackendPhysXModule.dll",
+        "ref/net10.0/UnityEngine.PhysicsCore2DModule.dll",
+        "ref/net10.0/UnityEngine.PhysicsModule.dll",
+        "ref/net10.0/UnityEngine.PropertiesModule.dll",
+        "ref/net10.0/UnityEngine.RenderAs2DModule.dll",
+        "ref/net10.0/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll",
+        "ref/net10.0/UnityEngine.ScreenCaptureModule.dll",
+        "ref/net10.0/UnityEngine.ScriptingModule.dll",
+        "ref/net10.0/UnityEngine.ShaderVariantAnalyticsModule.dll",
+        "ref/net10.0/UnityEngine.SharedInternalsModule.dll",
+        "ref/net10.0/UnityEngine.SpriteMaskModule.dll",
+        "ref/net10.0/UnityEngine.SpriteShapeModule.dll",
+        "ref/net10.0/UnityEngine.StreamingModule.dll",
+        "ref/net10.0/UnityEngine.SubstanceModule.dll",
+        "ref/net10.0/UnityEngine.SubsystemsModule.dll",
+        "ref/net10.0/UnityEngine.TLSModule.dll",
+        "ref/net10.0/UnityEngine.TerrainModule.dll",
+        "ref/net10.0/UnityEngine.TerrainPhysicsModule.dll",
+        "ref/net10.0/UnityEngine.TextCoreFontEngineModule.dll",
+        "ref/net10.0/UnityEngine.TextCoreTextEngineModule.dll",
+        "ref/net10.0/UnityEngine.TextRenderingModule.dll",
+        "ref/net10.0/UnityEngine.TilemapModule.dll",
+        "ref/net10.0/UnityEngine.U2DRuntimeModule.dll",
+        "ref/net10.0/UnityEngine.UI.dll",
+        "ref/net10.0/UnityEngine.UIElementsModule.dll",
+        "ref/net10.0/UnityEngine.UIModule.dll",
+        "ref/net10.0/UnityEngine.UmbraModule.dll",
+        "ref/net10.0/UnityEngine.UnityAnalyticsCommonModule.dll",
+        "ref/net10.0/UnityEngine.UnityAnalyticsModule.dll",
+        "ref/net10.0/UnityEngine.UnityConnectModule.dll",
+        "ref/net10.0/UnityEngine.UnityConsentModule.dll",
+        "ref/net10.0/UnityEngine.UnityCurlModule.dll",
+        "ref/net10.0/UnityEngine.UnityWebRequestAssetBundleModule.dll",
+        "ref/net10.0/UnityEngine.UnityWebRequestAudioModule.dll",
+        "ref/net10.0/UnityEngine.UnityWebRequestModule.dll",
+        "ref/net10.0/UnityEngine.UnityWebRequestTextureModule.dll",
+        "ref/net10.0/UnityEngine.UnityWebRequestWWWModule.dll",
+        "ref/net10.0/UnityEngine.VFXModule.dll",
+        "ref/net10.0/UnityEngine.VectorGraphicsModule.dll",
+        "ref/net10.0/UnityEngine.VehiclesModule.dll",
+        "ref/net10.0/UnityEngine.VideoModule.dll",
+        "ref/net10.0/UnityEngine.VirtualTexturingModule.dll",
+        "ref/net10.0/UnityEngine.WindModule.dll",
+        "ref/net10.0/UnityEngine.XRModule.dll",
+        "ref/net10.0/UnityEngine.dll",
+        "unityengine.modules.il2cpp.6000.5.48982.5.nupkg.sha512",
+        "unityengine.modules.il2cpp.nuspec"
+      ]
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net10.0": [
+      "BepInEx.Unity.IL2CPP >= 6.0.0-be.94",
+      "EscapeFromTushonka.GameLibs >= 1.3.5.1-48982.8",
+      "SPTushonka.Modules >= 5.0.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\danii\\.nuget\\packages\\": {}
+  },
+  "project": {
+    "version": "1.3.0",
+    "restore": {
+      "projectUniqueName": "C:\\SPT\\mods-src\\SmartSort\\Client\\SmartSort.Client.csproj",
+      "projectName": "SmartSort",
+      "projectPath": "C:\\SPT\\mods-src\\SmartSort\\Client\\SmartSort.Client.csproj",
+      "packagesPath": "C:\\Users\\danii\\.nuget\\packages\\",
+      "outputPath": "C:\\SPT\\mods-src\\SmartSort\\Client\\obj\\",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "C:\\Users\\danii\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "net10.0"
+      ],
+      "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net10.0": {
+          "framework": "net10.0",
+          "targetAlias": "net10.0",
+          "projectReferences": {}
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "all"
+      },
+      "SdkAnalysisLevel": "10.0.400"
+    },
+    "frameworks": {
+      "net10.0": {
+        "framework": "net10.0",
+        "targetAlias": "net10.0",
+        "dependencies": {
+          "BepInEx.Unity.IL2CPP": {
+            "include": "Compile",
+            "suppressParent": "All",
+            "target": "Package",
+            "version": "[6.0.0-be.94, )"
+          },
+          "EscapeFromTushonka.GameLibs": {
+            "suppressParent": "All",
+            "target": "Package",
+            "version": "[1.3.5.1-48982.8, )"
+          },
+          "SPTushonka.Modules": {
+            "include": "Compile",
+            "suppressParent": "All",
+            "target": "Package",
+            "version": "[5.0.0, )"
+          }
+        },
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401/PortableRuntimeIdentifierGraph.json",
+        "packagesToPrune": {
+          "Microsoft.CSharp": "(,4.7.32767]",
+          "Microsoft.VisualBasic": "(,10.4.32767]",
+          "Microsoft.Win32.Primitives": "(,4.3.32767]",
+          "Microsoft.Win32.Registry": "(,5.0.32767]",
+          "runtime.any.System.Collections": "(,4.3.32767]",
+          "runtime.any.System.Diagnostics.Tools": "(,4.3.32767]",
+          "runtime.any.System.Diagnostics.Tracing": "(,4.3.32767]",
+          "runtime.any.System.Globalization": "(,4.3.32767]",
+          "runtime.any.System.Globalization.Calendars": "(,4.3.32767]",
+          "runtime.any.System.IO": "(,4.3.32767]",
+          "runtime.any.System.Reflection": "(,4.3.32767]",
+          "runtime.any.System.Reflection.Extensions": "(,4.3.32767]",
+          "runtime.any.System.Reflection.Primitives": "(,4.3.32767]",
+          "runtime.any.System.Resources.ResourceManager": "(,4.3.32767]",
+          "runtime.any.System.Runtime": "(,4.3.32767]",
+          "runtime.any.System.Runtime.Handles": "(,4.3.32767]",
+          "runtime.any.System.Runtime.InteropServices": "(,4.3.32767]",
+          "runtime.any.System.Text.Encoding": "(,4.3.32767]",
+          "runtime.any.System.Text.Encoding.Extensions": "(,4.3.32767]",
+          "runtime.any.System.Threading.Tasks": "(,4.3.32767]",
+          "runtime.any.System.Threading.Timer": "(,4.3.32767]",
+          "runtime.aot.System.Collections": "(,4.3.32767]",
+          "runtime.aot.System.Diagnostics.Tools": "(,4.3.32767]",
+          "runtime.aot.System.Diagnostics.Tracing": "(,4.3.32767]",
+          "runtime.aot.System.Globalization": "(,4.3.32767]",
+          "runtime.aot.System.Globalization.Calendars": "(,4.3.32767]",
+          "runtime.aot.System.IO": "(,4.3.32767]",
+          "runtime.aot.System.Reflection": "(,4.3.32767]",
+          "runtime.aot.System.Reflection.Extensions": "(,4.3.32767]",
+          "runtime.aot.System.Reflection.Primitives": "(,4.3.32767]",
+          "runtime.aot.System.Resources.ResourceManager": "(,4.3.32767]",
+          "runtime.aot.System.Runtime": "(,4.3.32767]",
+          "runtime.aot.System.Runtime.Handles": "(,4.3.32767]",
+          "runtime.aot.System.Runtime.InteropServices": "(,4.3.32767]",
+          "runtime.aot.System.Text.Encoding": "(,4.3.32767]",
+          "runtime.aot.System.Text.Encoding.Extensions": "(,4.3.32767]",
+          "runtime.aot.System.Threading.Tasks": "(,4.3.32767]",
+          "runtime.aot.System.Threading.Timer": "(,4.3.32767]",
+          "runtime.debian.8-x64.runtime.native.System": "(,4.3.32767]",
+          "runtime.debian.8-x64.runtime.native.System.IO.Compression": "(,4.3.32767]",
+          "runtime.debian.8-x64.runtime.native.System.Net.Http": "(,4.3.32767]",
+          "runtime.debian.8-x64.runtime.native.System.Net.Security": "(,4.3.32767]",
+          "runtime.debian.8-x64.runtime.native.System.Security.Cryptography": "(,4.3.32767]",
+          "runtime.debian.8-x64.runtime.native.System.Security.Cryptography.OpenSsl": "(,4.3.32767]",
+          "runtime.debian.9-x64.runtime.native.System": "(,4.3.32767]",
+          "runtime.debian.9-x64.runtime.native.System.IO.Compression": "(,4.3.32767]",
+          "runtime.debian.9-x64.runtime.native.System.Net.Http": "(,4.3.32767]",
+          "runtime.debian.9-x64.runtime.native.System.Net.Security": "(,4.3.32767]",
+          "runtime.fedora.23-x64.runtime.native.System": "(,4.3.32767]",
+          "runtime.fedora.23-x64.runtime.native.System.IO.Compression": "(,4.3.32767]",
+          "runtime.fedora.23-x64.runtime.native.System.Net.Http": "(,4.3.32767]",
+          "runtime.fedora.23-x64.runtime.native.System.Net.Security": "(,4.3.32767]",
+          "runtime.fedora.23-x64.runtime.native.System.Security.Cryptography": "(,4.3.32767]",
+          "runtime.fedora.23-x64.runtime.native.System.Security.Cryptography.OpenSsl": "(,4.3.32767]",
+          "runtime.fedora.24-x64.runtime.native.System": "(,4.3.32767]",
+          "runtime.fedora.24-x64.runtime.native.System.IO.Compression": "(,4.3.32767]",
+          "runtime.fedora.24-x64.runtime.native.System.Net.Http": "(,4.3.32767]",
+          "runtime.fedora.24-x64.runtime.native.System.Net.Security": "(,4.3.32767]",
+          "runtime.fedora.24-x64.runtime.native.System.Security.Cryptography": "(,4.3.32767]",
+          "runtime.fedora.24-x64.runtime.native.System.Security.Cryptography.OpenSsl": "(,4.3.32767]",
+          "runtime.fedora.27-x64.runtime.native.System": "(,4.3.32767]",
+          "runtime.fedora.27-x64.runtime.native.System.IO.Compression": "(,4.3.32767]",
+          "runtime.fedora.27-x64.runtime.native.System.Net.Http": "(,4.3.32767]",
+          "runtime.fedora.27-x64.runtime.native.System.Net.Security": "(,4.3.32767]",
+          "runtime.fedora.28-x64.runtime.native.System": "(,4.3.32767]",
+          "runtime.fedora.28-x64.runtime.native.System.IO.Compression": "(,4.3.32767]",
+          "runtime.fedora.28-x64.runtime.native.System.Net.Http": "(,4.3.32767]",
+          "runtime.fedora.28-x64.runtime.native.System.Net.Security": "(,4.3.32767]",
+          "runtime.opensuse.13.2-x64.runtime.native.System": "(,4.3.32767]",
+          "runtime.opensuse.13.2-x64.runtime.native.System.IO.Compression": "(,4.3.32767]",
+          "runtime.opensuse.13.2-x64.runtime.native.System.Net.Http": "(,4.3.32767]",
+          "runtime.opensuse.13.2-x64.runtime.native.System.Net.Security": "(,4.3.32767]",
+          "runtime.opensuse.13.2-x64.runtime.native.System.Security.Cryptography": "(,4.3.32767]",
+          "runtime.opensuse.13.2-x64.runtime.native.System.Security.Cryptography.OpenSsl": "(,4.3.32767]",
+          "runtime.opensuse.42.1-x64.runtime.native.System": "(,4.3.32767]",
+          "runtime.opensuse.42.1-x64.runtime.native.System.IO.Compression": "(,4.3.32767]",
+          "runtime.opensuse.42.1-x64.runtime.native.System.Net.Http": "(,4.3.32767]",
+          "runtime.opensuse.42.1-x64.runtime.native.System.Net.Security": "(,4.3.32767]",
+          "runtime.opensuse.42.1-x64.runtime.native.System.Security.Cryptography": "(,4.3.32767]",
+          "runtime.opensuse.42.1-x64.runtime.native.System.Security.Cryptography.OpenSsl": "(,4.3.32767]",
+          "runtime.opensuse.42.3-x64.runtime.native.System": "(,4.3.32767]",
+          "runtime.opensuse.42.3-x64.runtime.native.System.IO.Compression": "(,4.3.32767]",
+          "runtime.opensuse.42.3-x64.runtime.native.System.Net.Http": "(,4.3.32767]",
+          "runtime.opensuse.42.3-x64.runtime.native.System.Net.Security": "(,4.3.32767]",
+          "runtime.osx.10.10-x64.runtime.native.System": "(,4.3.32767]",
+          "runtime.osx.10.10-x64.runtime.native.System.IO.Compression": "(,4.3.32767]",
+          "runtime.osx.10.10-x64.runtime.native.System.Net.Http": "(,4.3.32767]",
+          "runtime.osx.10.10-x64.runtime.native.System.Net.Security": "(,4.3.32767]",
+          "runtime.osx.10.10-x64.runtime.native.System.Security.Cryptography": "(,4.3.32767]",
+          "runtime.osx.10.10-x64.runtime.native.System.Security.Cryptography.Apple": "(,4.3.32767]",
+          "runtime.osx.10.10-x64.runtime.native.System.Security.Cryptography.OpenSsl": "(,4.3.32767]",
+          "runtime.rhel.7-x64.runtime.native.System": "(,4.3.32767]",
+          "runtime.rhel.7-x64.runtime.native.System.IO.Compression": "(,4.3.32767]",
+          "runtime.rhel.7-x64.runtime.native.System.Net.Http": "(,4.3.32767]",
+          "runtime.rhel.7-x64.runtime.native.System.Net.Security": "(,4.3.32767]",
+          "runtime.rhel.7-x64.runtime.native.System.Security.Cryptography": "(,4.3.32767]",
+          "runtime.rhel.7-x64.runtime.native.System.Security.Cryptography.OpenSsl": "(,4.3.32767]",
+          "runtime.ubuntu.14.04-x64.runtime.native.System": "(,4.3.32767]",
+          "runtime.ubuntu.14.04-x64.runtime.native.System.IO.Compression": "(,4.3.32767]",
+          "runtime.ubuntu.14.04-x64.runtime.native.System.Net.Http": "(,4.3.32767]",
+          "runtime.ubuntu.14.04-x64.runtime.native.System.Net.Security": "(,4.3.32767]",
+          "runtime.ubuntu.14.04-x64.runtime.native.System.Security.Cryptography": "(,4.3.32767]",
+          "runtime.ubuntu.14.04-x64.runtime.native.System.Security.Cryptography.OpenSsl": "(,4.3.32767]",
+          "runtime.ubuntu.16.04-x64.runtime.native.System": "(,4.3.32767]",
+          "runtime.ubuntu.16.04-x64.runtime.native.System.IO.Compression": "(,4.3.32767]",
+          "runtime.ubuntu.16.04-x64.runtime.native.System.Net.Http": "(,4.3.32767]",
+          "runtime.ubuntu.16.04-x64.runtime.native.System.Net.Security": "(,4.3.32767]",
+          "runtime.ubuntu.16.04-x64.runtime.native.System.Security.Cryptography": "(,4.3.32767]",
+          "runtime.ubuntu.16.04-x64.runtime.native.System.Security.Cryptography.OpenSsl": "(,4.3.32767]",
+          "runtime.ubuntu.16.10-x64.runtime.native.System": "(,4.3.32767]",
+          "runtime.ubuntu.16.10-x64.runtime.native.System.IO.Compression": "(,4.3.32767]",
+          "runtime.ubuntu.16.10-x64.runtime.native.System.Net.Http": "(,4.3.32767]",
+          "runtime.ubuntu.16.10-x64.runtime.native.System.Net.Security": "(,4.3.32767]",
+          "runtime.ubuntu.16.10-x64.runtime.native.System.Security.Cryptography": "(,4.3.32767]",
+          "runtime.ubuntu.16.10-x64.runtime.native.System.Security.Cryptography.OpenSsl": "(,4.3.32767]",
+          "runtime.ubuntu.18.04-x64.runtime.native.System": "(,4.3.32767]",
+          "runtime.ubuntu.18.04-x64.runtime.native.System.IO.Compression": "(,4.3.32767]",
+          "runtime.ubuntu.18.04-x64.runtime.native.System.Net.Http": "(,4.3.32767]",
+          "runtime.ubuntu.18.04-x64.runtime.native.System.Net.Security": "(,4.3.32767]",
+          "runtime.unix.Microsoft.Win32.Primitives": "(,4.3.32767]",
+          "runtime.unix.System.Console": "(,4.3.32767]",
+          "runtime.unix.System.Diagnostics.Debug": "(,4.3.32767]",
+          "runtime.unix.System.IO.FileSystem": "(,4.3.32767]",
+          "runtime.unix.System.Net.Primitives": "(,4.3.32767]",
+          "runtime.unix.System.Net.Sockets": "(,4.3.32767]",
+          "runtime.unix.System.Private.Uri": "(,4.3.32767]",
+          "runtime.unix.System.Runtime.Extensions": "(,4.3.32767]",
+          "runtime.win.Microsoft.Win32.Primitives": "(,4.3.32767]",
+          "runtime.win.System.Console": "(,4.3.32767]",
+          "runtime.win.System.Diagnostics.Debug": "(,4.3.32767]",
+          "runtime.win.System.IO.FileSystem": "(,4.3.32767]",
+          "runtime.win.System.Net.Primitives": "(,4.3.32767]",
+          "runtime.win.System.Net.Sockets": "(,4.3.32767]",
+          "runtime.win.System.Runtime.Extensions": "(,4.3.32767]",
+          "runtime.win10-arm-aot.runtime.native.System.IO.Compression": "(,4.0.32767]",
+          "runtime.win10-arm64.runtime.native.System.IO.Compression": "(,4.3.32767]",
+          "runtime.win10-x64-aot.runtime.native.System.IO.Compression": "(,4.0.32767]",
+          "runtime.win10-x86-aot.runtime.native.System.IO.Compression": "(,4.0.32767]",
+          "runtime.win7-x64.runtime.native.System.IO.Compression": "(,4.3.32767]",
+          "runtime.win7-x86.runtime.native.System.IO.Compression": "(,4.3.32767]",
+          "runtime.win7.System.Private.Uri": "(,4.3.32767]",
+          "runtime.win8-arm.runtime.native.System.IO.Compression": "(,4.3.32767]",
+          "System.AppContext": "(,4.3.32767]",
+          "System.Buffers": "(,5.0.32767]",
+          "System.Collections": "(,4.3.32767]",
+          "System.Collections.Concurrent": "(,4.3.32767]",
+          "System.Collections.Immutable": "(,10.0.32767]",
+          "System.Collections.NonGeneric": "(,4.3.32767]",
+          "System.Collections.Specialized": "(,4.3.32767]",
+          "System.ComponentModel": "(,4.3.32767]",
+          "System.ComponentModel.Annotations": "(,4.3.32767]",
+          "System.ComponentModel.EventBasedAsync": "(,4.3.32767]",
+          "System.ComponentModel.Primitives": "(,4.3.32767]",
+          "System.ComponentModel.TypeConverter": "(,4.3.32767]",
+          "System.Console": "(,4.3.32767]",
+          "System.Data.Common": "(,4.3.32767]",
+          "System.Data.DataSetExtensions": "(,4.4.32767]",
+          "System.Diagnostics.Contracts": "(,4.3.32767]",
+          "System.Diagnostics.Debug": "(,4.3.32767]",
+          "System.Diagnostics.DiagnosticSource": "(,10.0.32767]",
+          "System.Diagnostics.FileVersionInfo": "(,4.3.32767]",
+          "System.Diagnostics.Process": "(,4.3.32767]",
+          "System.Diagnostics.StackTrace": "(,4.3.32767]",
+          "System.Diagnostics.TextWriterTraceListener": "(,4.3.32767]",
+          "System.Diagnostics.Tools": "(,4.3.32767]",
+          "System.Diagnostics.TraceSource": "(,4.3.32767]",
+          "System.Diagnostics.Tracing": "(,4.3.32767]",
+          "System.Drawing.Primitives": "(,4.3.32767]",
+          "System.Dynamic.Runtime": "(,4.3.32767]",
+          "System.Formats.Asn1": "(,10.0.32767]",
+          "System.Formats.Tar": "(,10.0.32767]",
+          "System.Globalization": "(,4.3.32767]",
+          "System.Globalization.Calendars": "(,4.3.32767]",
+          "System.Globalization.Extensions": "(,4.3.32767]",
+          "System.IO": "(,4.3.32767]",
+          "System.IO.Compression": "(,4.3.32767]",
+          "System.IO.Compression.ZipFile": "(,4.3.32767]",
+          "System.IO.FileSystem": "(,4.3.32767]",
+          "System.IO.FileSystem.AccessControl": "(,4.4.32767]",
+          "System.IO.FileSystem.DriveInfo": "(,4.3.32767]",
+          "System.IO.FileSystem.Primitives": "(,4.3.32767]",
+          "System.IO.FileSystem.Watcher": "(,4.3.32767]",
+          "System.IO.IsolatedStorage": "(,4.3.32767]",
+          "System.IO.MemoryMappedFiles": "(,4.3.32767]",
+          "System.IO.Pipelines": "(,10.0.32767]",
+          "System.IO.Pipes": "(,4.3.32767]",
+          "System.IO.Pipes.AccessControl": "(,5.0.32767]",
+          "System.IO.UnmanagedMemoryStream": "(,4.3.32767]",
+          "System.Linq": "(,4.3.32767]",
+          "System.Linq.AsyncEnumerable": "(,10.0.32767]",
+          "System.Linq.Expressions": "(,4.3.32767]",
+          "System.Linq.Parallel": "(,4.3.32767]",
+          "System.Linq.Queryable": "(,4.3.32767]",
+          "System.Memory": "(,5.0.32767]",
+          "System.Net.Http": "(,4.3.32767]",
+          "System.Net.Http.Json": "(,10.0.32767]",
+          "System.Net.NameResolution": "(,4.3.32767]",
+          "System.Net.NetworkInformation": "(,4.3.32767]",
+          "System.Net.Ping": "(,4.3.32767]",
+          "System.Net.Primitives": "(,4.3.32767]",
+          "System.Net.Requests": "(,4.3.32767]",
+          "System.Net.Security": "(,4.3.32767]",
+          "System.Net.ServerSentEvents": "(,10.0.32767]",
+          "System.Net.Sockets": "(,4.3.32767]",
+          "System.Net.WebHeaderCollection": "(,4.3.32767]",
+          "System.Net.WebSockets": "(,4.3.32767]",
+          "System.Net.WebSockets.Client": "(,4.3.32767]",
+          "System.Numerics.Vectors": "(,5.0.32767]",
+          "System.ObjectModel": "(,4.3.32767]",
+          "System.Private.DataContractSerialization": "(,4.3.32767]",
+          "System.Private.Uri": "(,4.3.32767]",
+          "System.Reflection": "(,4.3.32767]",
+          "System.Reflection.DispatchProxy": "(,6.0.32767]",
+          "System.Reflection.Emit": "(,4.7.32767]",
+          "System.Reflection.Emit.ILGeneration": "(,4.7.32767]",
+          "System.Reflection.Emit.Lightweight": "(,4.7.32767]",
+          "System.Reflection.Extensions": "(,4.3.32767]",
+          "System.Reflection.Metadata": "(,10.0.32767]",
+          "System.Reflection.Primitives": "(,4.3.32767]",
+          "System.Reflection.TypeExtensions": "(,4.3.32767]",
+          "System.Resources.Reader": "(,4.3.32767]",
+          "System.Resources.ResourceManager": "(,4.3.32767]",
+          "System.Resources.Writer": "(,4.3.32767]",
+          "System.Runtime": "(,4.3.32767]",
+          "System.Runtime.CompilerServices.Unsafe": "(,7.0.32767]",
+          "System.Runtime.CompilerServices.VisualC": "(,4.3.32767]",
+          "System.Runtime.Extensions": "(,4.3.32767]",
+          "System.Runtime.Handles": "(,4.3.32767]",
+          "System.Runtime.InteropServices": "(,4.3.32767]",
+          "System.Runtime.InteropServices.RuntimeInformation": "(,4.3.32767]",
+          "System.Runtime.Loader": "(,4.3.32767]",
+          "System.Runtime.Numerics": "(,4.3.32767]",
+          "System.Runtime.Serialization.Formatters": "(,4.3.32767]",
+          "System.Runtime.Serialization.Json": "(,4.3.32767]",
+          "System.Runtime.Serialization.Primitives": "(,4.3.32767]",
+          "System.Runtime.Serialization.Xml": "(,4.3.32767]",
+          "System.Security.AccessControl": "(,6.0.32767]",
+          "System.Security.Claims": "(,4.3.32767]",
+          "System.Security.Cryptography.Algorithms": "(,4.3.32767]",
+          "System.Security.Cryptography.Cng": "(,5.0.32767]",
+          "System.Security.Cryptography.Csp": "(,4.3.32767]",
+          "System.Security.Cryptography.Encoding": "(,4.3.32767]",
+          "System.Security.Cryptography.OpenSsl": "(,5.0.32767]",
+          "System.Security.Cryptography.Primitives": "(,4.3.32767]",
+          "System.Security.Cryptography.X509Certificates": "(,4.3.32767]",
+          "System.Security.Principal": "(,4.3.32767]",
+          "System.Security.Principal.Windows": "(,5.0.32767]",
+          "System.Security.SecureString": "(,4.3.32767]",
+          "System.Text.Encoding": "(,4.3.32767]",
+          "System.Text.Encoding.CodePages": "(,10.0.32767]",
+          "System.Text.Encoding.Extensions": "(,4.3.32767]",
+          "System.Text.Encodings.Web": "(,10.0.32767]",
+          "System.Text.Json": "(,10.0.32767]",
+          "System.Text.RegularExpressions": "(,4.3.32767]",
+          "System.Threading": "(,4.3.32767]",
+          "System.Threading.AccessControl": "(,10.0.32767]",
+          "System.Threading.Channels": "(,10.0.32767]",
+          "System.Threading.Overlapped": "(,4.3.32767]",
+          "System.Threading.Tasks": "(,4.3.32767]",
+          "System.Threading.Tasks.Dataflow": "(,10.0.32767]",
+          "System.Threading.Tasks.Extensions": "(,5.0.32767]",
+          "System.Threading.Tasks.Parallel": "(,4.3.32767]",
+          "System.Threading.Thread": "(,4.3.32767]",
+          "System.Threading.ThreadPool": "(,4.3.32767]",
+          "System.Threading.Timer": "(,4.3.32767]",
+          "System.ValueTuple": "(,4.5.32767]",
+          "System.Xml.ReaderWriter": "(,4.3.32767]",
+          "System.Xml.XDocument": "(,4.3.32767]",
+          "System.Xml.XmlDocument": "(,4.3.32767]",
+          "System.Xml.XmlSerializer": "(,4.3.32767]",
+          "System.Xml.XPath": "(,4.3.32767]",
+          "System.Xml.XPath.XDocument": "(,5.0.32767]"
+        }
+      }
+    }
+  }
+}

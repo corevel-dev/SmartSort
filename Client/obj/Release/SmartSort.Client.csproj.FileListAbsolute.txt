@@ -1,0 +1,12 @@
+C:\SPT\mods-src\SmartSort\Client\obj\Release\SmartSort.Client.csproj.AssemblyReference.cache
+C:\SPT\mods-src\SmartSort\Client\obj\Release\SmartSort.Client.GeneratedMSBuildEditorConfig.editorconfig
+C:\SPT\mods-src\SmartSort\Client\obj\Release\SmartSort.Client.AssemblyInfoInputs.cache
+C:\SPT\mods-src\SmartSort\Client\obj\Release\SmartSort.Client.AssemblyInfo.cs
+C:\SPT\mods-src\SmartSort\Client\obj\Release\SmartSort.Client.csproj.CoreCompileInputs.cache
+C:\SPT\mods-src\SmartSort\Client\bin\Release\SmartSort.deps.json
+C:\SPT\mods-src\SmartSort\Client\bin\Release\SmartSort.dll
+C:\SPT\mods-src\SmartSort\Client\bin\Release\SmartSort.pdb
+C:\SPT\mods-src\SmartSort\Client\obj\Release\SmartSort.dll
+C:\SPT\mods-src\SmartSort\Client\obj\Release\refint\SmartSort.dll
+C:\SPT\mods-src\SmartSort\Client\obj\Release\SmartSort.pdb
+C:\SPT\mods-src\SmartSort\Client\obj\Release\ref\SmartSort.dll

@@ -1,0 +1,14 @@
+C:\SPT\mods-src\SmartSort\tools\PackerTest\bin\Release\net10.0\PackerTest.exe
+C:\SPT\mods-src\SmartSort\tools\PackerTest\bin\Release\net10.0\PackerTest.deps.json
+C:\SPT\mods-src\SmartSort\tools\PackerTest\bin\Release\net10.0\PackerTest.runtimeconfig.json
+C:\SPT\mods-src\SmartSort\tools\PackerTest\bin\Release\net10.0\PackerTest.dll
+C:\SPT\mods-src\SmartSort\tools\PackerTest\bin\Release\net10.0\PackerTest.pdb
+C:\SPT\mods-src\SmartSort\tools\PackerTest\obj\Release\net10.0\PackerTest.GeneratedMSBuildEditorConfig.editorconfig
+C:\SPT\mods-src\SmartSort\tools\PackerTest\obj\Release\net10.0\PackerTest.AssemblyInfoInputs.cache
+C:\SPT\mods-src\SmartSort\tools\PackerTest\obj\Release\net10.0\PackerTest.AssemblyInfo.cs
+C:\SPT\mods-src\SmartSort\tools\PackerTest\obj\Release\net10.0\PackerTest.csproj.CoreCompileInputs.cache
+C:\SPT\mods-src\SmartSort\tools\PackerTest\obj\Release\net10.0\PackerTest.dll
+C:\SPT\mods-src\SmartSort\tools\PackerTest\obj\Release\net10.0\refint\PackerTest.dll
+C:\SPT\mods-src\SmartSort\tools\PackerTest\obj\Release\net10.0\PackerTest.pdb
+C:\SPT\mods-src\SmartSort\tools\PackerTest\obj\Release\net10.0\PackerTest.genruntimeconfig.cache
+C:\SPT\mods-src\SmartSort\tools\PackerTest\obj\Release\net10.0\ref\PackerTest.dll

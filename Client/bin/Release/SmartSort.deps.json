@@ -1,0 +1,141 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "SmartSort/1.3.0": {
+        "dependencies": {
+          "EscapeFromTushonka.GameLibs": "1.3.5.1-48982.8"
+        },
+        "runtime": {
+          "SmartSort.dll": {}
+        }
+      },
+      "AssetRipper.Primitives/3.2.0": {
+        "runtime": {
+          "lib/net9.0/AssetRipper.Primitives.dll": {
+            "assemblyVersion": "3.2.0.0",
+            "fileVersion": "3.2.0.0"
+          }
+        }
+      },
+      "EscapeFromTushonka.GameLibs/1.3.5.1-48982.8": {
+        "dependencies": {
+          "Il2CppInterop.Common": "1.6.26",
+          "Il2CppInterop.Runtime": "1.6.26"
+        }
+      },
+      "Iced/1.21.0": {
+        "runtime": {
+          "lib/netstandard2.1/Iced.dll": {
+            "assemblyVersion": "1.21.0.0",
+            "fileVersion": "1.21.0.0"
+          }
+        }
+      },
+      "Il2CppInterop.Common/1.6.26": {
+        "dependencies": {
+          "Iced": "1.21.0",
+          "Microsoft.Extensions.Logging.Abstractions": "10.0.16"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Il2CppInterop.Common.dll": {
+            "assemblyVersion": "1.6.26.0",
+            "fileVersion": "1.6.26.0"
+          }
+        }
+      },
+      "Il2CppInterop.Runtime/1.6.26": {
+        "dependencies": {
+          "AssetRipper.Primitives": "3.2.0",
+          "Iced": "1.21.0",
+          "Il2CppInterop.Common": "1.6.26"
+        },
+        "runtime": {
+          "lib/net10.0/Il2CppInterop.Runtime.dll": {
+            "assemblyVersion": "1.6.26.0",
+            "fileVersion": "1.6.26.0"
+          }
+        }
+      },
+      "Microsoft.Extensions.DependencyInjection.Abstractions/10.0.16": {
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1626.57010"
+          }
+        }
+      },
+      "Microsoft.Extensions.Logging.Abstractions/10.0.16": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.16"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.Logging.Abstractions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1626.57010"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SmartSort/1.3.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "AssetRipper.Primitives/3.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-UtDpl72yG5/KUj3BsNP7k2sF13nqqeaJ4sTANZZd/gb+t9YULYYzcyNfxuvdptenlsQIUBmMwTVHUn6TZ61Jqg==",
+      "path": "assetripper.primitives/3.2.0",
+      "hashPath": "assetripper.primitives.3.2.0.nupkg.sha512"
+    },
+    "EscapeFromTushonka.GameLibs/1.3.5.1-48982.8": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-NyfDIzzDiUhyE/JyzvnRHZVCOi6ixWNedE8S4avpu/3gdt7782B9ICqk2Pj6RshKNbFsHdp5l6JTetNV6dZKzQ==",
+      "path": "escapefromtushonka.gamelibs/1.3.5.1-48982.8",
+      "hashPath": "escapefromtushonka.gamelibs.1.3.5.1-48982.8.nupkg.sha512"
+    },
+    "Iced/1.21.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-dv5+81Q1TBQvVMSOOOmRcjJmvWcX3BZPZsIq31+RLc5cNft0IHAyNlkdb7ZarOWG913PyBoFDsDXoCIlKmLclg==",
+      "path": "iced/1.21.0",
+      "hashPath": "iced.1.21.0.nupkg.sha512"
+    },
+    "Il2CppInterop.Common/1.6.26": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-47v9bEHv+FcWJs9/acK0/wiYSOQRhV9crdZpAOdsv70ZLXwG1PSHsJ25g+2IhlVJc68nbVjgIZdSb/Cx9C/C7A==",
+      "path": "il2cppinterop.common/1.6.26",
+      "hashPath": "il2cppinterop.common.1.6.26.nupkg.sha512"
+    },
+    "Il2CppInterop.Runtime/1.6.26": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-bDoqAezdhf1rD0LcfMqMJvow8jFKybWjruZFcjZsIzMogV3G7Ph1SPFPiXqlGvzwqj5Uj/YVzC2xldSobNfPPg==",
+      "path": "il2cppinterop.runtime/1.6.26",
+      "hashPath": "il2cppinterop.runtime.1.6.26.nupkg.sha512"
+    },
+    "Microsoft.Extensions.DependencyInjection.Abstractions/10.0.16": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-kKh8j78Ec09QGH5Vp82pHxlPIa6U1svZPpGDdKSLK9/3sj02Ot93CDLGZQe8rX8T0ga8dGmD4cOJM302qwMzxw==",
+      "path": "microsoft.extensions.dependencyinjection.abstractions/10.0.16",
+      "hashPath": "microsoft.extensions.dependencyinjection.abstractions.10.0.16.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Logging.Abstractions/10.0.16": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-DBqfxE5p/mFWbrJECJHtSUL5PYVjcdFabCdhiolUiMAUNGAI56m2yxKKcpXvWczgNk0YECquO9lC5kh1T9nzig==",
+      "path": "microsoft.extensions.logging.abstractions/10.0.16",
+      "hashPath": "microsoft.extensions.logging.abstractions.10.0.16.nupkg.sha512"
+    }
+  }
+}

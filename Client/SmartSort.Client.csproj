@@ -1,0 +1,36 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Nullable>disable</Nullable>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <DebugType>portable</DebugType>
+    <RootNamespace>SmartSort</RootNamespace>
+    <Version>1.3.0</Version>
+    <AssemblyVersion>1.3.0.0</AssemblyVersion>
+    <FileVersion>1.3.0.0</FileVersion>
+    <Authors>corevel</Authors>
+    <Product>Smart Sort</Product>
+    <Copyright>Copyright (c) 2026 corevel</Copyright>
+    <RepositoryUrl>https://github.com/corevel/SmartSort</RepositoryUrl>
+    <AssemblyName>SmartSort</AssemblyName>
+    <SPTPath Condition="'$(SPTPath)' == ''">C:\SPT\</SPTPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="BepInEx.Unity.IL2CPP" Version="6.0.0-be.94" IncludeAssets="compile" PrivateAssets="all" />
+    <PackageReference Include="EscapeFromTushonka.GameLibs" Version="1.3.5.1-48982.8" PrivateAssets="all" />
+    <PackageReference Include="SPTushonka.Modules" Version="5.0.0" IncludeAssets="compile" PrivateAssets="all" />
+  </ItemGroup>
+
+  <Target Name="InstallToSpt" AfterTargets="Build">
+    <PropertyGroup>
+      <ModDir>$(SPTPath)BepInEx\plugins\corevel-SmartSort\</ModDir>
+    </PropertyGroup>
+    <MakeDir Directories="$(ModDir)" />
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(ModDir)" SkipUnchangedFiles="true" />
+    <Copy SourceFiles="$(MSBuildProjectDirectory)\..\README.md" DestinationFolder="$(ModDir)" SkipUnchangedFiles="true" Condition="Exists('$(MSBuildProjectDirectory)\..\README.md')" />
+  </Target>
+</Project>
+
